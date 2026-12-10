@@ -1,0 +1,2215 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Stack Development — Complete Exam Answers</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2735;
+      --muted: #526174;
+      --accent: #145da0;
+      --line: #d7e0e9;
+      --paper: #ffffff;
+      --wash: #f2f6fa;
+      --code: #f4f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    header,
+    main,
+    footer {
+      width: min(940px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 38px 0 20px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+    }
+
+    p {
+      margin: 8px 0 12px;
+    }
+
+    .subtitle,
+    .meta {
+      color: var(--muted);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 12px;
+    }
+
+    nav,
+    .question {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 3px 14px #1d27350b;
+    }
+
+    nav {
+      padding: 16px 20px;
+      margin: 12px 0 24px;
+    }
+
+    nav strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .question {
+      padding: 22px 26px;
+      margin: 18px 0;
+      break-inside: avoid;
+    }
+
+    .question h2 {
+      font-size: 1.25rem;
+    }
+
+    .marks {
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 500;
+    }
+
+    .prompt {
+      padding: 12px 15px;
+      border-left: 4px solid var(--accent);
+      background: #f4f8fc;
+      margin: 12px 0 18px;
+    }
+
+    .prompt ol {
+      margin: 8px 0 0;
+      padding-left: 22px;
+    }
+
+    .prompt li {
+      margin: 6px 0;
+    }
+
+    .answer {
+      border-top: 1px solid var(--line);
+      padding-top: 4px;
+    }
+
+    ul,
+    ol {
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    pre {
+      background: var(--code);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font: 13px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+      white-space: pre;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    footer {
+      padding: 12px 0 36px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        font-size: 15px;
+      }
+
+      header {
+        padding-top: 24px;
+      }
+
+      .question {
+        padding: 17px;
+      }
+
+      pre {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+        font-size: 11pt;
+      }
+
+      header,
+      main,
+      footer {
+        width: 100%;
+      }
+
+      header {
+        padding-top: 0;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .question {
+        box-shadow: none;
+        border-color: #aaa;
+        padding: 16px;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+
+      .question {
+        break-inside: avoid-page;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Full Stack Development: Exam Questions and Answers</h1>
+    <p class="subtitle">Complete study guide for all five supplied examination papers</p>
+    <div class="meta">
+      <span><strong>Papers:</strong> TMC101 (2024, 2025), TMC106 (2023), TMC304 (2023), TMC305 (2022)</span>
+      <span><strong>Format:</strong> Original question followed immediately by model answer</span>
+    </div>
+    <p class="note">The papers generally ask students to answer any two sub-questions in each main question, with 10
+      marks per sub-question. All sub-questions are included here for revision; adapt answer length to the marks and
+      your course conventions.</p>
+  </header>
+
+  <main>
+    <nav aria-label="Question index">
+      <strong>Jump to a question</strong>
+      <ul>
+        <li><a href="#paper-tmc101-2024">TMC101 — December 2024</a></li>
+        <li><a href="#paper-tmc101-2025">TMC101/TMD111 — December 2025</a></li>
+        <li><a href="#paper-tmc106-2023">TMC106 — January 2023</a></li>
+        <li><a href="#paper-tmc304-2023">TMC304 — December 2023</a></li>
+        <li><a href="#paper-tmc305-2022">TMC305 — December 2022</a></li>
+      </ul>
+    </nav>
+
+    <div id="paper-tmc101-2024">
+    <h2>TMC101 — December 2024</h2>
+    <p class="note">MCA First Semester • Full Stack Development • 3 hours • 100 marks • Each sub-question carries 10 marks.</p>
+    <section class="question" id="q1">
+      <h2>Question 1 <span class="marks">(2 × 10 = 20 marks)</span></h2>
+      <div class="answer">
+        <div class="prompt"><strong>Question 1(a):</strong> Describe the key differences between HTML and XHTML. How
+          does XHTML enforce stricter syntax rules? <em>(CO-1)</em></div>
+        <h3>Answer 1(a): HTML and XHTML</h3>
+        <p>HTML (HyperText Markup Language) defines the structure and meaning of web content. XHTML (Extensible
+          HyperText Markup Language) is HTML reformulated as an XML application. Both use elements, attributes, links,
+          forms and media, and modern browsers support HTML broadly. The important distinction is that XHTML requires
+          documents to obey XML’s well-formedness rules.</p>
+        <ul>
+          <li><strong>Case:</strong> HTML element and attribute names are generally case-insensitive; XHTML names must
+            be lowercase.</li>
+          <li><strong>Closing tags:</strong> HTML permits some optional end tags and void elements such as
+            <code>&lt;br&gt;</code>; XHTML requires every element to be closed, including empty elements such as
+            <code>&lt;br /&gt;</code>.</li>
+          <li><strong>Nesting:</strong> Elements must be properly nested; for example, close <code>&lt;em&gt;</code>
+            before closing its parent <code>&lt;p&gt;</code>.</li>
+          <li><strong>Attributes:</strong> Values must be quoted, and minimized Boolean attributes must be written with
+            explicit values, such as <code>checked="checked"</code>.</li>
+          <li><strong>Single root and namespace:</strong> An XHTML document has one root <code>&lt;html&gt;</code>
+            element, normally declaring the XHTML namespace. XML declarations and a matching XHTML DOCTYPE may also be
+            used for the chosen XHTML version.</li>
+          <li><strong>Characters:</strong> Reserved characters such as <code>&amp;</code> must be escaped in text and
+            attribute values (for example, <code>&amp;amp;</code>).</li>
+        </ul>
+        <p>These constraints make documents more predictable for XML tools and parsers, but can cause a strict XML
+          parser to reject a malformed document rather than recover as an HTML browser often does. XHTML should be
+          served with an appropriate media type if XML parsing is intended.</p>
+
+        <div class="prompt"><strong>Question 1(b):</strong> Create a complete XHTML webpage to showcase a university
+          department, incorporating images, hyperlinks, and formatted text. <em>(CO-1)</em></div>
+        <h3>Answer 1(b): Complete XHTML department page</h3>
+        <p>The example uses XHTML 1.0 Strict syntax. Replace the sample image path and contact details with real
+          department resources.</p>
+        <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;
+&lt;html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Department of Computer Science&lt;/title&gt;
+    &lt;meta http-equiv="Content-Type"
+          content="text/html; charset=UTF-8" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id="header"&gt;
+      &lt;h1&gt;Department of Computer Science&lt;/h1&gt;
+      &lt;p&gt;&lt;strong&gt;Learn, build, and explore technology.&lt;/strong&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div id="main"&gt;
+      &lt;h2&gt;About the department&lt;/h2&gt;
+      &lt;p&gt;Our department offers undergraduate and postgraduate
+        programmes in computing, software, and information systems.&lt;/p&gt;
+      &lt;img src="images/computer-lab.jpg"
+           alt="Students working in the computer laboratory"
+           width="640" height="360" /&gt;
+      &lt;h2&gt;Useful links&lt;/h2&gt;
+      &lt;p&gt;&lt;a href="programmes.html"&gt;Explore our programmes&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;Email: &lt;a href="mailto:cs@example.edu"&gt;cs@example.edu&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div id="footer"&gt;
+      &lt;p&gt;&lt;em&gt;University Department — Established for learning.&lt;/em&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <p>The namespace identifies XHTML; the document includes a title and content type, a meaningful heading
+          structure, an image with alternative text, hyperlinks, formatted text, and explicit closing/empty-element
+          syntax.</p>
+
+        <div class="prompt"><strong>Question 1(c):</strong> Demonstrate how to use different XHTML tags (e.g.,
+          &lt;table&gt;, &lt;ul&gt;, &lt;div&gt;) to create a structured web page for a product catalog. <em>(CO-1)</em>
+        </div>
+        <h3>Answer 1(c): XHTML product catalog</h3>
+        <p>A <code>&lt;div&gt;</code> groups page regions, an unordered list presents categories, and a table represents
+          genuinely tabular product data with header cells.</p>
+        <pre><code>&lt;div id="catalog"&gt;
+  &lt;h1&gt;Campus Bookstore Catalog&lt;/h1&gt;
+  &lt;div id="categories"&gt;
+    &lt;h2&gt;Categories&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Textbooks&lt;/li&gt;
+      &lt;li&gt;Stationery&lt;/li&gt;
+      &lt;li&gt;Accessories&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+  &lt;div id="products"&gt;
+    &lt;h2&gt;Featured products&lt;/h2&gt;
+    &lt;table&gt;
+      &lt;caption&gt;Available items and prices&lt;/caption&gt;
+      &lt;thead&gt;
+        &lt;tr&gt;&lt;th scope="col"&gt;Product&lt;/th&gt;
+            &lt;th scope="col"&gt;Category&lt;/th&gt;
+            &lt;th scope="col"&gt;Price&lt;/th&gt;&lt;/tr&gt;
+      &lt;/thead&gt;
+      &lt;tbody&gt;
+        &lt;tr&gt;&lt;td&gt;Web Development Basics&lt;/td&gt;
+            &lt;td&gt;Textbooks&lt;/td&gt;&lt;td&gt;₹450&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Laboratory Notebook&lt;/td&gt;
+            &lt;td&gt;Stationery&lt;/td&gt;&lt;td&gt;₹80&lt;/td&gt;&lt;/tr&gt;
+      &lt;/tbody&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <p>In XHTML, tags must be lowercase and properly nested, attributes quoted, and empty elements self-closed. In
+          an XML-validated XHTML document, ensure each character is valid for its declared encoding and escape reserved
+          characters.</p>
+      </div>
+    </section>
+
+
+
+    <section class="question" id="q2">
+      <h2>Question 2 <span class="marks">(2 × 10 = 20 marks)</span></h2>
+      <div class="answer">
+        <div class="prompt"><strong>Question 2(a):</strong> Explain the role of CSS in web development. Compare inline,
+          internal, and external stylesheets with examples. <em>(CO-1)</em></div>
+        <h3>Answer 2(a): Role and types of CSS</h3>
+        <p>CSS (Cascading Style Sheets) controls a document’s presentation: layout, spacing, colours, typography,
+          borders, animation and adaptation to different devices. Separating styling from HTML improves consistency,
+          reuse, accessibility of content, and maintainability. When declarations conflict, the cascade considers
+          origin, importance, cascade layer, specificity and source order.</p>
+        <ul>
+          <li><strong>Inline:</strong> Written in an element’s <code>style</code> attribute; affects only that element
+            and has high author-level specificity. Useful for quick, uniquely computed styles, but difficult to reuse
+            and override.</li>
+          <li><strong>Internal:</strong> Written inside a page’s <code>&lt;style&gt;</code> element; applies to that
+            document. Useful for a single-page demonstration or page-specific styles, but duplicates code across pages.
+          </li>
+          <li><strong>External:</strong> Written in a separate <code>.css</code> file and linked with
+            <code>&lt;link rel="stylesheet" href="site.css"&gt;</code>. Best for shared site styles: one change can
+            update many pages and browsers can cache the file.</li>
+        </ul>
+        <pre><code>&lt;p style="color: navy;"&gt;Inline style&lt;/p&gt;
+
+&lt;style&gt;
+  .notice { color: darkgreen; }
+&lt;/style&gt;
+&lt;p class="notice"&gt;Internal stylesheet&lt;/p&gt;
+
+/* site.css */
+.button { background: #145da0; color: white; }
+/* HTML: &lt;link rel="stylesheet" href="site.css"&gt; */</code></pre>
+        <p>Prefer external styles for ordinary site presentation. Avoid using inline styles as the default because they
+          couple content to presentation and complicate responsive design and theming.</p>
+
+        <div class="prompt"><strong>Question 2(b):</strong> Analyze the differences between various CSS selectors (e.g.,
+          class, id, pseudo-class) and their implications in dynamic styling. <em>(CO-1)</em></div>
+        <h3>Answer 2(b): Class, ID and pseudo-class selectors</h3>
+        <ul>
+          <li><strong>Class selector (<code>.class</code>):</strong> Matches every element carrying that class. It is
+            reusable and can be combined with other classes; for example, <code>.card.featured</code>. Specificity is
+            lower than an ID selector.</li>
+          <li><strong>ID selector (<code>#id</code>):</strong> Matches the element with that unique ID in a document. It
+            has higher specificity than a class. IDs are useful for unique anchors or JavaScript lookup, but relying on
+            them for reusable styling makes overrides harder.</li>
+          <li><strong>Pseudo-class (<code>:state</code>):</strong> Matches an element in a particular state or position
+            without adding a class, such as <code>a:hover</code>, <code>input:focus</code>,
+            <code>button:disabled</code>, or <code>li:nth-child(odd)</code>.</li>
+        </ul>
+        <pre><code>.action { background: #145da0; color: white; }
+#primary-action { font-weight: 700; }
+.action:hover, .action:focus-visible { background: #0c3f6c; }
+input:invalid { border: 2px solid #b42318; }</code></pre>
+        <p>For dynamic styling, pseudo-classes automatically reflect browser interaction and validity states; classes
+          are useful when application logic changes a component’s state (for example, adding <code>.is-open</code>).
+          JavaScript can toggle classes rather than assigning many style properties. Keep specificity manageable and
+          provide visible keyboard-focus styling; hover-only feedback is insufficient for touch and keyboard users.</p>
+
+        <div class="prompt"><strong>Question 2(c):</strong> Design a responsive webpage using CSS, incorporating media
+          queries for different screen sizes. <em>(CO-1)</em></div>
+        <h3>Answer 2(c): Responsive webpage with media queries</h3>
+        <p>Responsive design lets content reflow across viewport sizes. Use the viewport meta element, flexible widths,
+          a mobile-first base layout, and breakpoints only where the layout needs to change.</p>
+        <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;div class="layout"&gt;
+  &lt;aside class="sidebar"&gt;Course links&lt;/aside&gt;
+  &lt;main class="content"&gt;
+    &lt;h1&gt;Department updates&lt;/h1&gt;
+    &lt;div class="cards"&gt;
+      &lt;article class="card"&gt;Admissions&lt;/article&gt;
+      &lt;article class="card"&gt;Research&lt;/article&gt;
+      &lt;article class="card"&gt;Events&lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+&lt;/div&gt;</code></pre>
+        <pre><code>* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; }
+.layout { display: grid; grid-template-columns: 1fr; gap: 1rem; padding: 1rem; }
+.cards { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.card { padding: 1.25rem; border: 1px solid #cbd5e1; border-radius: .5rem; }
+img { max-width: 100%; height: auto; }
+
+@media (min-width: 600px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .layout { grid-template-columns: 220px minmax(0, 1fr); max-width: 1200px; margin: auto; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}</code></pre>
+        <p>On narrow screens the sidebar stacks and cards use one column. At tablet width cards form two columns; on
+          wider screens the sidebar sits beside the content and cards use three columns. Test the actual content at
+          intermediate widths, zoom levels and orientations; breakpoints should follow the design rather than a
+          particular device model.</p>
+      </div>
+    </section>
+
+    <section class="question" id="q3">
+      <h2>Question 3 <span class="marks">(2 × 10 = 20 marks)</span></h2>
+      <div class="answer">
+        <div class="prompt"><strong>Question 3(a):</strong> Develop a JavaScript program to validate a registration form
+          with fields for name, email, and phone number. <em>(CO-2)</em></div>
+        <h3>Answer 3(a): Registration form validation</h3>
+        <p>Client-side checks give fast feedback, but are not a security boundary: the server must repeat all important
+          validation. This example checks required fields, a basic email shape, and a 10-digit phone number; a real
+          application should choose phone rules suitable for its supported countries.</p>
+        <pre><code>&lt;form id="registration" novalidate&gt;
+  &lt;label&gt;Name
+    &lt;input id="name" name="name" autocomplete="name" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Email
+    &lt;input id="email" name="email" type="email"
+           autocomplete="email" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Phone number
+    &lt;input id="phone" name="phone" type="tel"
+           autocomplete="tel" required&gt;
+  &lt;/label&gt;
+  &lt;button type="submit"&gt;Register&lt;/button&gt;
+  &lt;p id="feedback" role="status" aria-live="polite"&gt;&lt;/p&gt;
+&lt;/form&gt;
+
+&lt;script&gt;
+  const form = document.getElementById("registration");
+  const feedback = document.getElementById("feedback");
+
+  form.addEventListener("submit", (event) =&gt; {
+    event.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const errors = [];
+
+    if (!name) errors.push("Enter your name.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      errors.push("Enter a valid email address.");
+    }
+    if (!/^\d{10}$/.test(phone)) {
+      errors.push("Enter a 10-digit phone number.");
+    }
+
+    if (errors.length) {
+      feedback.textContent = errors.join(" ");
+      return;
+    }
+    feedback.textContent = "Form is valid. It can now be submitted.";
+    // Send the values to the server here; validate them again server-side.
+  });
+&lt;/script&gt;</code></pre>
+        <p>The labels make fields accessible, the email input also benefits from browser validation, and the live status
+          reports errors without relying on colour alone. For production, submit via a secure request, show
+          field-specific messages, normalize inputs appropriately, and validate on the server.</p>
+
+        <div class="prompt"><strong>Question 3(b):</strong> Analyze the role of the Document Object Model (DOM) in
+          dynamic web development. Provide examples of DOM manipulation using JavaScript. <em>(CO-2)</em></div>
+        <h3>Answer 3(b): DOM and dynamic development</h3>
+        <p>The DOM is the browser’s in-memory, tree-shaped representation of an HTML document. Elements, attributes and
+          text are represented as nodes. The browser exposes this tree through APIs such as <code>document</code>,
+          allowing JavaScript to find nodes, read or update content, change attributes/classes, create nodes and respond
+          to events.</p>
+        <pre><code>&lt;ul id="tasks"&gt;&lt;li&gt;Read the brief&lt;/li&gt;&lt;/ul&gt;
+&lt;button id="add-task" type="button"&gt;Add task&lt;/button&gt;
+&lt;script&gt;
+  const list = document.querySelector("#tasks");
+  document.querySelector("#add-task").addEventListener("click", () =&gt; {
+    const item = document.createElement("li");
+    item.textContent = "Review the solution";
+    list.append(item);
+  });
+
+  list.classList.add("task-list");
+  list.setAttribute("aria-label", "Current tasks");
+&lt;/script&gt;</code></pre>
+        <p>DOM event listeners enable interactive features such as form feedback, menus, filters and live counters.
+          Prefer <code>textContent</code> for plain user-provided text; assigning untrusted strings to
+          <code>innerHTML</code> can interpret markup and create cross-site scripting risks. Batch updates where
+          practical and keep event handlers and DOM updates organized as an interface grows.</p>
+
+        <div class="prompt"><strong>Question 3(c):</strong> Critique the limitations of JavaScript in handling complex
+          events or animations compared to modern frameworks. <em>(CO-2)</em></div>
+        <h3>Answer 3(c): JavaScript compared with modern frameworks</h3>
+        <p>JavaScript itself is not inherently unable to handle complex events or animation. The language and browser
+          APIs provide event listeners, requestAnimationFrame, Web Animations, CSS transitions, workers and other
+          facilities. The challenge is often organizing an increasingly complex interface, not a hard limitation in the
+          language.</p>
+        <ul>
+          <li><strong>State coordination:</strong> Manually synchronizing application state with many DOM nodes can
+            become error-prone. Frameworks offer conventions and component/state models that make updates more
+            predictable.</li>
+          <li><strong>Event complexity:</strong> Large numbers of handlers require careful cleanup, delegation, focus
+            management and prevention of duplicate listeners. Framework lifecycle tools and component boundaries can
+            help, though they do not remove the need to understand browser events.</li>
+          <li><strong>Animation:</strong> Per-frame JavaScript that triggers layout or paint can cause jank. CSS
+            transforms/transitions or the Web Animations API often provide simpler, smoother effects. Frameworks do not
+            automatically make expensive animation fast.</li>
+          <li><strong>Scale and consistency:</strong> Frameworks provide reusable components, routing or
+            state-management integrations, and established patterns; their learning curve, bundle size, dependencies and
+            upgrade costs are trade-offs.</li>
+          <li><strong>Performance and accessibility:</strong> Poorly written plain JavaScript can be inefficient, and a
+            framework can also be inefficient. Both approaches need profiling, semantic HTML, keyboard support,
+            reduced-motion handling and testing.</li>
+        </ul>
+        <p>Use vanilla JavaScript for focused interactions and small pages; choose a framework when the application’s
+          component reuse, state complexity, team needs and ecosystem benefits justify it. Frameworks complement rather
+          than replace JavaScript, the DOM, CSS and browser APIs.</p>
+      </div>
+    </section>
+
+    <section class="question" id="q4">
+      <h2>Question 4 <span class="marks">(2 × 10 = 20 marks)</span></h2>
+      <div class="answer">
+        <div class="prompt"><strong>Question 4(a):</strong> Analyze the differences between GET and POST methods in PHP,
+          highlighting their advantages and use cases. <em>(CO-3)</em></div>
+        <h3>Answer 4(a): GET and POST in PHP</h3>
+        <p>GET and POST are HTTP request methods; PHP exposes their submitted parameters through different superglobals.
+          They express different intentions and should be selected accordingly.</p>
+        <ul>
+          <li><strong>GET:</strong> Sends parameters in the URL query string, available in PHP through
+            <code>$_GET</code>. It is suitable for retrieving or filtering a resource, such as
+            <code>products.php?category=books</code>. URLs can be bookmarked, shared, cached and indexed. Query strings
+            are visible in browser history, logs and referrer data, and length is limited by clients/servers.</li>
+          <li><strong>POST:</strong> Sends form data in the request body, commonly available through <code>$_POST</code>
+            for standard URL-encoded or multipart forms. It is suitable for operations such as creating an account or
+            placing an order, and for larger form submissions. The data is not displayed in the URL, but POST is <em>not
+              encrypted</em> by itself; use HTTPS. POST bodies can still be logged or inspected.</li>
+          <li><strong>Semantics:</strong> GET should be safe and not change server state. POST is commonly used for
+            state-changing requests. Neither method alone provides authentication, authorization, input validation, or
+            CSRF protection.</li>
+        </ul>
+        <pre><code>// GET: catalog.php?category=books
+$category = filter_input(INPUT_GET, 'category', FILTER_UNSAFE_RAW);
+
+// POST: create.php receives a form body
+$title = trim($_POST['title'] ?? '');</code></pre>
+        <p>Validate and authorize every request on the server, escape output for its HTML context, use prepared SQL
+          statements, and add CSRF protection to state-changing forms. Do not put passwords or secrets in a GET URL.</p>
+
+        <div class="prompt"><strong>Question 4(b):</strong> Write a PHP script to create a simple login system with
+          session handling. <em>(CO-3)</em></div>
+        <h3>Answer 4(b): Login with PHP sessions</h3>
+        <p>This self-contained teaching example demonstrates a session and password verification. The in-memory demo
+          user is intentionally temporary; a real system loads a password hash from a database, uses HTTPS, and adds
+          protections such as CSRF checks and login throttling.</p>
+        <pre><code>&lt;?php
+session_start();
+
+// Demo only: replace this array with a database lookup.
+$users = [
+    'student@example.com' =&gt; password_hash('DemoPass123!', PASSWORD_DEFAULT)
+];
+$error = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $username = trim($_POST['username'] ?? '');
+    $password = $_POST['password'] ?? '';
+    $hash = $users[$username] ?? null;
+
+    if ($hash !== null &amp;&amp; password_verify($password, $hash)) {
+        session_regenerate_id(true);
+        $_SESSION['user'] = $username;
+        header('Location: ' . strtok($_SERVER['REQUEST_URI'], '?'));
+        exit;
+    }
+    $error = 'Invalid username or password.';
+}
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST' &amp;&amp; isset($_POST['logout'])) {
+    $_SESSION = [];
+    if (ini_get('session.use_cookies')) {
+        $params = session_get_cookie_params();
+        setcookie(session_name(), '', time() - 42000,
+            $params['path'], $params['domain'],
+            $params['secure'], $params['httponly']);
+    }
+    session_destroy();
+    header('Location: ' . strtok($_SERVER['REQUEST_URI'], '?'));
+    exit;
+}
+
+if (isset($_SESSION['user'])) {
+    $safeUser = htmlspecialchars($_SESSION['user'], ENT_QUOTES, 'UTF-8');
+    echo '&lt;p&gt;Welcome, ' . $safeUser . '&lt;/p&gt;';
+    echo '&lt;form method="post"&gt;
+      &lt;button type="submit" name="logout" value="1"&gt;Log out&lt;/button&gt;
+    &lt;/form&gt;';
+} else {
+    if ($error !== '') {
+        echo '&lt;p role="alert"&gt;' .
+            htmlspecialchars($error, ENT_QUOTES, 'UTF-8') . '&lt;/p&gt;';
+    }
+    echo '&lt;form method="post"&gt;
+      &lt;label&gt;Email &lt;input name="username" type="email" required&gt;&lt;/label&gt;
+      &lt;label&gt;Password &lt;input name="password" type="password" required&gt;&lt;/label&gt;
+      &lt;button type="submit"&gt;Log in&lt;/button&gt;
+    &lt;/form&gt;';
+}
+?&gt;</code></pre>
+        <p><code>session_start()</code> resumes or creates the session. On success, the script regenerates the session
+          ID to reduce session-fixation risk and stores the authenticated identity in <code>$_SESSION</code>. Protected
+          pages should check that session value and enforce authorization. Logout clears session data and its cookie
+          before destroying the session. For production, perform logout through a CSRF-protected POST request, configure
+          secure cookie attributes, store salted password hashes using <code>password_hash()</code>, and verify them
+          using <code>password_verify()</code>.</p>
+
+        <div class="prompt"><strong>Question 4(c):</strong> Evaluate the impact of PHP functions in creating modular and
+          reusable code. Illustrate your answer with examples. <em>(CO-3)</em></div>
+        <h3>Answer 4(c): Functions, modularity and reuse in PHP</h3>
+        <p>A function packages a named operation behind parameters and a return value. Functions reduce duplication,
+          give a task one clear location for changes, improve readability, and make behavior easier to test. They also
+          allow common validation, formatting or database operations to be shared among pages.</p>
+        <pre><code>&lt;?php
+function formatPrice(float $amount, string $currency = 'INR'): string
+{
+    return $currency . ' ' . number_format($amount, 2);
+}
+
+function isValidEmail(string $email): bool
+{
+    return filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
+}
+
+$priceLabel = formatPrice(1299.5); // INR 1,299.50
+$emailOk = isValidEmail('student@example.com'); // true
+?&gt;</code></pre>
+        <p><strong>Benefits:</strong> a single implementation can serve many callers; well-chosen parameters and return
+          types document the contract; focused functions are easier to unit test; and modules can separate concerns (for
+          example, input validation, business rules and output formatting). In larger projects, namespaced functions or
+          classes can organize reusable code and Composer can autoload packages.</p>
+        <p><strong>Trade-offs:</strong> too many tiny or overly generic functions can obscure the program flow. Hidden
+          global state, side effects and unclear names make reuse harder. Functions should have a cohesive
+          responsibility, explicit inputs/outputs, appropriate error handling and no accidental dependence on
+          request-specific globals. Reuse should simplify the design rather than create abstraction for its own sake.
+        </p>
+      </div>
+    </section>
+
+    <section class="question" id="q5">
+      <h2>Question 5 <span class="marks">(2 × 10 = 20 marks)</span></h2>
+      <div class="answer">
+        <div class="prompt"><strong>Question 5(a):</strong> Describe the components of the MERN stack, explaining the
+          role of each technology (MongoDB, Express.js, ReactJS, Node.js) in full-stack development. <em>(CO-4)</em>
+        </div>
+        <h3>Answer 5(a): MERN components</h3>
+        <p>MERN is a JavaScript-based full-stack combination. A typical request travels from the React client to an
+          Express route running on Node.js; the server can query MongoDB, then return data (often JSON) to the client.
+        </p>
+        <ul>
+          <li><strong>MongoDB:</strong> A document-oriented NoSQL database that stores records as BSON documents in
+            collections. It persists application data and supports queries, indexes and aggregation. Schema design,
+            validation, access controls and backups still need deliberate planning.</li>
+          <li><strong>Express.js:</strong> A web framework for Node.js. It defines routes and middleware for HTTP
+            requests, request parsing, authentication, validation and error handling, and sends responses to clients.
+          </li>
+          <li><strong>ReactJS:</strong> A JavaScript library for building user interfaces from reusable components. It
+            renders the front end, responds to user interaction, manages or consumes UI state, and calls server APIs.
+          </li>
+          <li><strong>Node.js:</strong> A JavaScript runtime outside the browser, commonly used to run the Express
+            server. It handles incoming requests and coordinates business logic, database access and API responses.</li>
+        </ul>
+        <p>The stack can reduce context switching because JavaScript is used across client and server, but each layer
+          has a distinct responsibility. Data validation and authorization must be enforced on the server, not trusted
+          to React alone. MongoDB’s document model is not automatically suitable for every relational data problem.</p>
+
+        <div class="prompt"><strong>Question 5(b):</strong> Explain the differences between front-end and back-end
+          development in the context of the MERN stack. Highlight how ReactJS and Node.js contribute to this process.
+          <em>(CO-4)</em></div>
+        <h3>Answer 5(b): Front end and back end in MERN</h3>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Aspect</th>
+              <th scope="col">Front end</th>
+              <th scope="col">Back end</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Main role</th>
+              <td>Displays interface and handles user interaction.</td>
+              <td>Applies business rules, verifies access, and reads or changes persistent data.</td>
+            </tr>
+            <tr>
+              <th scope="row">MERN technology</th>
+              <td>ReactJS in the browser.</td>
+              <td>Node.js runtime, Express.js server, MongoDB data store.</td>
+            </tr>
+            <tr>
+              <th scope="row">Typical work</th>
+              <td>Components, forms, navigation, client state, accessibility.</td>
+              <td>HTTP routes, validation, authentication, database queries, logging and error handling.</td>
+            </tr>
+            <tr>
+              <th scope="row">Communication</th>
+              <td>Sends API requests and renders responses.</td>
+              <td>Returns an appropriate HTTP status and data, commonly JSON.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>ReactJS builds the visible interface as components and can request data, for example with
+          <code>fetch("/api/courses")</code>. It should not contain database credentials or be treated as a security
+          boundary because client code is delivered to users. Node.js runs server-side JavaScript; with Express it
+          exposes endpoints such as <code>GET /api/courses</code>, applies validation and access rules, queries MongoDB,
+          and returns a response. The client and server are separate processes connected through an API, even when they
+          share JavaScript and are deployed together.</p>
+
+        <div class="prompt"><strong>Question 5(c):</strong> Analyze the role of Node.js in handling server-side
+          operations and discuss its advantages over traditional server-side languages. <em>(CO-4)</em></div>
+        <h3>Answer 5(c): Node.js server-side role and advantages</h3>
+        <p>Node.js is a JavaScript runtime built on the V8 engine. Its event loop and non-blocking I/O model allow a
+          server to manage many concurrent connections efficiently when work is largely I/O-bound. Application code
+          starts a server, receives requests, performs asynchronous operations (such as database or network calls), and
+          sends responses. Express or another framework commonly supplies routing and middleware.</p>
+        <ul>
+          <li><strong>Shared language:</strong> Teams can use JavaScript across browser and server, and reuse some
+            validation logic or data types where appropriate.</li>
+          <li><strong>Effective I/O concurrency:</strong> Asynchronous non-blocking operations suit APIs, streaming and
+            real-time connections that spend time waiting on I/O.</li>
+          <li><strong>Large ecosystem:</strong> npm provides libraries and tooling for web servers, testing and
+            integrations; dependencies should still be reviewed and maintained.</li>
+          <li><strong>Rapid API development:</strong> Frameworks such as Express provide routing and middleware patterns
+            for building services.</li>
+          <li><strong>JSON compatibility:</strong> JavaScript objects map naturally to JSON used by many web APIs.</li>
+        </ul>
+        <p>Compared with some traditional request-per-thread or synchronous server setups, Node.js can use fewer
+          resources for many I/O-waiting connections and offers a familiar language to JavaScript teams. This is not a
+          universal performance advantage: CPU-heavy synchronous work can block the event loop, and other runtimes also
+          support asynchronous I/O and high concurrency. Use worker threads, background jobs or separate services for
+          expensive CPU tasks when needed. Select a server technology based on workload, team expertise, ecosystem,
+          operational needs and maintainability—not language alone.</p>
+      </div>
+    </section>
+    </div>
+    <section class="question" id="paper-tmc101-2025">
+      <h2>TMC101/TMD111 — December 2025 <span class="marks">MCA / MCA AI &amp; DS</span></h2>
+      <p class="note">Full Stack Development • 3 hours • 100 marks • Each sub-question carries 10 marks.</p>
+
+      <h3>Question 1</h3>
+      <div class="prompt"><strong>Question 1(a):</strong> Explain the main features and advantages of XHTML. Write a
+        well-structured XHTML document that displays your name, course, and a short paragraph using proper tags.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(a): XHTML features and sample document</h3>
+        <p>XHTML is HTML expressed using XML rules. It uses standard markup for headings, paragraphs, links, lists and
+          forms, while requiring a document to be well-formed: lowercase element names, quoted attribute values,
+          correctly nested elements, explicit closing tags and self-closing empty elements. A well-formed XHTML document
+          can be parsed by XML tools, has a predictable structure and encourages consistent markup. XHTML is not
+          inherently more feature-rich or faster than HTML; its benefit is strict structure and compatibility with XML
+          workflows.</p>
+        <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;
+&lt;html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Student Profile&lt;/title&gt;
+    &lt;meta http-equiv="Content-Type"
+          content="text/html; charset=UTF-8" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Your Name&lt;/h1&gt;
+    &lt;h2&gt;MCA — Full Stack Development&lt;/h2&gt;
+    &lt;p&gt;I am learning to design and build complete web applications.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <p>Replace “Your Name” with the student’s name. The root element declares the XHTML namespace; tags are
+          lowercase and closed, and the empty meta element ends with <code>/&gt;</code>.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 1(b):</strong> What are HTML elements and attributes? Demonstrate the use of
+        id, class, src, href, and alt attributes with examples. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(b): Elements and attributes</h3>
+        <p>An <strong>element</strong> is a markup unit usually consisting of a start tag, content and an end tag, such
+          as <code>&lt;p&gt;Text&lt;/p&gt;</code>. Some elements are void and have no content, such as
+          <code>&lt;img&gt;</code>. An <strong>attribute</strong> is a name-value pair in a start tag that supplies
+          extra information or behavior.</p>
+        <pre><code>&lt;section id="about" class="card featured"&gt;
+  &lt;h2&gt;About the course&lt;/h2&gt;
+  &lt;img src="images/lab.jpg"
+       alt="Students learning in a computer laboratory"&gt;
+  &lt;a class="read-more" href="course-details.html"&gt;Read details&lt;/a&gt;
+&lt;/section&gt;</code></pre>
+        <ul>
+          <li><code>id</code> identifies one element in the document (here, <code>about</code>); it should be unique.
+          </li>
+          <li><code>class</code> assigns reusable style or behavior labels; one element may have several classes.</li>
+          <li><code>src</code> gives an image or media element its resource URL.</li>
+          <li><code>href</code> gives an anchor its destination.</li>
+          <li><code>alt</code> provides a text alternative for an image; useful descriptions improve accessibility,
+            while decorative images should have empty alt text.</li>
+        </ul>
+      </div>
+
+      <div class="prompt"><strong>Question 1(c):</strong> Create an XHTML page containing hyperlinks to: (1) another
+        page in the same website, (2) an external website, and (3) a specific section within the same page.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(c): Three XHTML hyperlinks</h3>
+        <p>An anchor’s <code>href</code> contains the relative path, absolute URL or fragment identifier of the
+          destination. Fragment links point to an element with a matching <code>id</code>.</p>
+        <pre><code>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;
+&lt;html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Useful Links&lt;/title&gt;
+    &lt;meta http-equiv="Content-Type"
+          content="text/html; charset=UTF-8" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="courses.html"&gt;Another page on this site&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="https://www.example.org"&gt;External website&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contact"&gt;Contact section on this page&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;h2 id="contact"&gt;Contact&lt;/h2&gt;
+    &lt;p&gt;Email the department for more information.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <p>Relative paths keep links within the site; a full URL identifies an external resource. The fragment
+          <code>#contact</code> scrolls to the matching ID.</p>
+      </div>
+
+      <h3>Question 2</h3>
+      <div class="prompt"><strong>Question 2(a):</strong> Define Cascading Style Sheets (CSS). Discuss the difference
+        between inline, internal, and external styles with suitable code snippets. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(a): CSS and stylesheet locations</h3>
+        <p>CSS is a rule-based language that controls the presentation of HTML/XML documents, including colour, spacing,
+          typography, layout and responsive behavior. Its cascade resolves competing rules using factors such as
+          importance, specificity and source order.</p>
+        <ul>
+          <li><strong>Inline:</strong> A <code>style</code> attribute on one element. Immediate but difficult to reuse
+            or maintain.</li>
+          <li><strong>Internal:</strong> Rules in a page’s <code>&lt;style&gt;</code> element. Useful for one document;
+            not shared automatically by other pages.</li>
+          <li><strong>External:</strong> Rules in a separate CSS file linked from HTML. Reusable across pages, easier to
+            maintain and cache; preferred for site-wide styles.</li>
+        </ul>
+        <pre><code>&lt;p style="color: navy;"&gt;Inline style&lt;/p&gt;
+&lt;style&gt;.notice { color: green; }&lt;/style&gt;
+&lt;p class="notice"&gt;Internal style&lt;/p&gt;
+&lt;!-- In the head: --&gt;
+&lt;link rel="stylesheet" href="site.css" /&gt;
+/* site.css: .notice { color: green; } */</code></pre>
+      </div>
+
+      <div class="prompt"><strong>Question 2(b):</strong> Design an XHTML form for a Job Application that includes: Full
+        Name, Email ID, Department (drop-down), Resume Upload (file input), Submit and Reset buttons. <em>(CO1)</em>
+      </div>
+      <div class="answer">
+        <h3>Answer 2(b): XHTML job application form</h3>
+        <p>The form uses labels associated with controls, a select list for department, and multipart encoding for a
+          file upload. A server must still validate fields and securely handle the uploaded file.</p>
+        <pre><code>&lt;form action="apply.php" method="post"
+      enctype="multipart/form-data"&gt;
+  &lt;p&gt;
+    &lt;label for="full-name"&gt;Full Name:&lt;/label&gt;
+    &lt;input type="text" id="full-name" name="full_name"
+           required="required" /&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label for="email"&gt;Email ID:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email"
+           required="required" /&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label for="department"&gt;Department:&lt;/label&gt;
+    &lt;select id="department" name="department"&gt;
+      &lt;option value="computer-science"&gt;Computer Science&lt;/option&gt;
+      &lt;option value="mathematics"&gt;Mathematics&lt;/option&gt;
+      &lt;option value="management"&gt;Management&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/p&gt;
+  &lt;p&gt;
+    &lt;label for="resume"&gt;Resume Upload:&lt;/label&gt;
+    &lt;input type="file" id="resume" name="resume"
+           accept=".pdf,.doc,.docx" /&gt;
+  &lt;/p&gt;
+  &lt;input type="submit" value="Submit Application" /&gt;
+  &lt;input type="reset" value="Reset" /&gt;
+&lt;/form&gt;</code></pre>
+      </div>
+
+      <div class="prompt"><strong>Question 2(c):</strong> Compare and contrast the usage of the following CSS properties
+        with examples: (1) margin vs padding, (2) visibility vs display, (3) position: relative vs position: absolute.
+        <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(c): CSS property comparisons</h3>
+        <ul>
+          <li><strong>Margin and padding:</strong> Margin is outside the border and separates neighboring boxes; padding
+            is inside the border between content and border. Backgrounds usually extend through padding but not margin.
+            Vertical margins of block boxes can collapse.</li>
+          <li><strong>Visibility and display:</strong> <code>visibility: hidden</code> hides painting but preserves the
+            element’s layout space. <code>display: none</code> removes it from layout and it is not rendered.</li>
+          <li><strong>Relative and absolute positioning:</strong> A relatively positioned element remains in normal flow
+            and can be offset from its original position. An absolutely positioned element is removed from normal flow
+            and positioned relative to its nearest positioned ancestor (or the initial containing block).</li>
+        </ul>
+        <pre><code>.box { margin: 20px; padding: 12px; }
+.invisible { visibility: hidden; }
+.removed { display: none; }
+.parent { position: relative; height: 160px; }
+.badge { position: absolute; top: 8px; right: 8px; }
+.shifted { position: relative; left: 10px; }</code></pre>
+        <p>Choose the property that matches whether space should remain and whether the element should participate in
+          normal flow.</p>
+      </div>
+
+      <h3>Question 3</h3>
+      <div class="prompt"><strong>Question 3(a):</strong> Create an HTML table to display Student Results with columns:
+        Roll No, Name, Subject, Marks, and Grade. Merge the header cells appropriately. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 3(a): Student results table</h3>
+        <p>A spanning title cell can merge across all five columns, with a second header row identifying each column.
+          The <code>scope</code> attributes associate headings with their columns.</p>
+        <pre><code>&lt;table&gt;
+  &lt;caption&gt;Examination results&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th colspan="5"&gt;Student Results&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Roll No&lt;/th&gt;
+      &lt;th scope="col"&gt;Name&lt;/th&gt;
+      &lt;th scope="col"&gt;Subject&lt;/th&gt;
+      &lt;th scope="col"&gt;Marks&lt;/th&gt;
+      &lt;th scope="col"&gt;Grade&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;101&lt;/td&gt;&lt;td&gt;Asha&lt;/td&gt;&lt;td&gt;Web Development&lt;/td&gt;
+      &lt;td&gt;86&lt;/td&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;102&lt;/td&gt;&lt;td&gt;Ravi&lt;/td&gt;&lt;td&gt;Web Development&lt;/td&gt;
+      &lt;td&gt;74&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+      </div>
+
+      <div class="prompt"><strong>Question 3(b):</strong> Explain the CSS Box Model. Describe the roles of content,
+        padding, border, and margin. Write CSS code to apply different margins and padding to a paragraph.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 3(b): CSS Box Model</h3>
+        <p>Each element is laid out as a rectangular box. From inside out, it contains the <strong>content</strong>
+          (text or children), <strong>padding</strong> (space around content inside the border), <strong>border</strong>
+          (edge around padding/content), and <strong>margin</strong> (outside spacing separating boxes). With the
+          default <code>content-box</code>, declared width applies to content only; with <code>border-box</code>, width
+          includes content, padding and border.</p>
+        <pre><code>p {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 12px 24px 20px 8px; /* top right bottom left */
+  padding: 10px 16px;         /* vertical, then horizontal */
+  border: 1px solid #444;
+}</code></pre>
+        <p>Margins control separation between the paragraph and surrounding elements; padding controls the breathing
+          room within the paragraph’s border.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 3(c):</strong> What is the difference between var, let, and const? <em>(CO3,
+          CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 3(c): var, let and const</h3>
+        <ul>
+          <li><code>var</code> is function-scoped (or global-scoped at top level), can be redeclared and reassigned, and
+            is hoisted with an initial value of <code>undefined</code>. Its behavior can make block-level code
+            surprising.</li>
+          <li><code>let</code> is block-scoped, can be reassigned, but cannot be redeclared in the same scope. It is not
+            usable before its declaration due to the temporal dead zone.</li>
+          <li><code>const</code> is block-scoped and must be initialized; its binding cannot be reassigned. For objects
+            and arrays, their contents can still be mutated unless separately protected.</li>
+        </ul>
+        <pre><code>var oldValue = 1;
+let count = 2;
+count = 3;
+const courses = ["HTML"];
+courses.push("CSS"); // allowed; the binding is unchanged</code></pre>
+        <p>Use <code>const</code> by default, <code>let</code> when reassignment is needed, and avoid <code>var</code>
+          in modern code unless a specific legacy behavior is required.</p>
+      </div>
+
+      <h3>Question 4</h3>
+      <div class="prompt"><strong>Question 4(a):</strong> What is the Document Object Model (DOM)? Explain how
+        JavaScript can dynamically modify page content using DOM manipulation methods. <em>(CO3, CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(a): DOM manipulation</h3>
+        <p>The DOM is the browser’s object-tree representation of a document. JavaScript uses DOM APIs to select nodes,
+          change text or attributes, update classes, create or remove elements, and register event listeners. This
+          enables interfaces to respond without reloading the whole page.</p>
+        <pre><code>&lt;p id="message"&gt;Original text&lt;/p&gt;
+&lt;button id="update" type="button"&gt;Update&lt;/button&gt;
+&lt;script&gt;
+  const message = document.getElementById("message");
+  document.getElementById("update").addEventListener("click", () =&gt; {
+    message.textContent = "The page was updated dynamically.";
+    message.classList.add("highlight");
+  });
+&lt;/script&gt;</code></pre>
+        <p><code>textContent</code> inserts text without interpreting it as HTML. Use server-side validation for
+          submitted data and avoid inserting untrusted strings with <code>innerHTML</code>.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 4(b):</strong> Explain the process of event handling in JavaScript. <em>(CO3,
+          CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(b): JavaScript event handling</h3>
+        <p>An event is a browser-signaled occurrence such as a click, key press, form submission or page load. A handler
+          is a function that runs in response. Register it with <code>addEventListener</code>; the browser invokes it
+          with an event object. Events generally propagate through capture, target and bubble phases. A handler can
+          inspect the target, prevent a default action with <code>preventDefault()</code>, or stop propagation when
+          appropriate.</p>
+        <pre><code>const form = document.querySelector("#signup");
+form.addEventListener("submit", (event) =&gt; {
+  event.preventDefault();
+  const data = new FormData(form);
+  console.log(data.get("email"));
+});</code></pre>
+        <p>Prefer event listeners over inline HTML event attributes because they separate behavior from markup and
+          support multiple listeners. Remove listeners when necessary to avoid leaks, especially for temporary
+          components.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 4(c):</strong> Define arrays in PHP. Explain how to create, access, and loop
+        through: (1) Indexed arrays, (2) Associative arrays, and (3) Multidimensional arrays. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 4(c): PHP array types</h3>
+        <p>A PHP array is an ordered map that associates keys with values. Keys can be integers or strings, so arrays
+          support list-like, associative and nested structures.</p>
+        <pre><code>&lt;?php
+// Indexed: integer keys, usually starting at zero
+$colors = ['red', 'green', 'blue'];
+echo $colors[0];
+foreach ($colors as $color) {
+    echo htmlspecialchars($color, ENT_QUOTES, 'UTF-8');
+}
+
+// Associative: named string keys
+$student = ['name' =&gt; 'Asha', 'roll' =&gt; 101];
+echo $student['name'];
+foreach ($student as $key =&gt; $value) {
+    echo $key . ': ' . $value;
+}
+
+// Multidimensional: arrays nested inside an array
+$marks = [
+    ['name' =&gt; 'Asha', 'score' =&gt; 86],
+    ['name' =&gt; 'Ravi', 'score' =&gt; 74]
+];
+foreach ($marks as $row) {
+    echo $row['name'] . ': ' . $row['score'];
+}
+?&gt;</code></pre>
+        <p>Access an indexed item by numeric key, an associative item by its named key, and a nested value by chaining
+          keys such as <code>$marks[0]['score']</code>. Escape dynamic values before placing them in HTML.</p>
+      </div>
+
+      <h3>Question 5</h3>
+      <div class="prompt"><strong>Question 5(a):</strong> Define MySQL and its role in web development. Write the steps
+        and syntax to: (1) Connect PHP to a MySQL database, and (2) Retrieve records using SQL SELECT. <em>(CO5)</em>
+      </div>
+      <div class="answer">
+        <h3>Answer 5(a): PHP and MySQL</h3>
+        <p>MySQL is a relational database management system. It stores related data in tables and uses SQL to define,
+          retrieve and modify records. A PHP application connects to MySQL, submits queries, receives results, and
+          renders appropriate output. Typical steps are: configure credentials, create a connection, handle connection
+          errors, execute a query, iterate results, and close resources.</p>
+        <pre><code>&lt;?php
+$mysqli = new mysqli(
+    'localhost',
+    getenv('DB_USER'),
+    getenv('DB_PASSWORD'),
+    'college'
+);
+if ($mysqli-&gt;connect_errno) {
+    throw new RuntimeException('Database connection failed.');
+}
+
+$result = $mysqli-&gt;query(
+    'SELECT roll_no, name, course FROM students ORDER BY roll_no'
+);
+while ($row = $result-&gt;fetch_assoc()) {
+    echo htmlspecialchars($row['name'], ENT_QUOTES, 'UTF-8');
+}
+$result-&gt;free();
+$mysqli-&gt;close();
+?&gt;</code></pre>
+        <p>In real applications, use secrets from protected configuration, show safe error messages to users, and use
+          prepared statements whenever query values come from user input.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 5(b):</strong> What is the MERN stack? Explain the role of each component
+        (MongoDB, Express, React, Node) in developing a full-stack application. <em>(CO6)</em></div>
+      <div class="answer">
+        <h3>Answer 5(b): MERN stack</h3>
+        <p>MERN is a web stack composed of MongoDB, Express.js, React and Node.js.</p>
+        <ul>
+          <li><strong>MongoDB:</strong> Stores application data as BSON documents in collections; supports queries and
+            indexes.</li>
+          <li><strong>Express:</strong> Provides server routing and middleware for HTTP requests, validation,
+            authentication and responses.</li>
+          <li><strong>React:</strong> Builds the browser interface from reusable components, manages UI state and
+            communicates with API endpoints.</li>
+          <li><strong>Node:</strong> Runs JavaScript on the server and hosts Express, coordinating business logic and
+            database access.</li>
+        </ul>
+        <p>For example, a React course page calls an Express API route running on Node; that route queries MongoDB and
+          returns JSON. React renders the response. The client must not contain database secrets; authorization and
+          validation belong on the server.</p>
+      </div>
+
+      <div class="prompt"><strong>Question 5(c):</strong> Explain the concepts of Virtual DOM and Component-based
+        Architecture in ReactJS. How do these features improve performance and maintainability? <em>(CO6)</em></div>
+      <div class="answer">
+        <h3>Answer 5(c): Virtual DOM and components</h3>
+        <p>The <strong>Virtual DOM</strong> is a lightweight in-memory representation of the UI React derives from
+          component state and props. When data changes, React compares the new description with the previous one
+          (reconciliation) and commits the necessary updates to the real DOM. This can avoid unnecessary DOM operations,
+          though it does not guarantee every React app is faster than carefully optimized direct DOM code.</p>
+        <p><strong>Component-based architecture</strong> divides the interface into reusable units with clear inputs
+          (props), state and rendering. Components can be composed into pages, tested independently and maintained in
+          smaller files. A change to a shared component can consistently update its uses.</p>
+        <pre><code>function CourseCard({ name }) {
+  return &lt;article className="course-card"&gt;{name}&lt;/article&gt;;
+}
+function CourseList() {
+  return &lt;section&gt;
+    &lt;CourseCard name="HTML and CSS" /&gt;
+    &lt;CourseCard name="JavaScript" /&gt;
+  &lt;/section&gt;;
+}</code></pre>
+        <p>These features improve developer productivity and can reduce unnecessary DOM work. Performance still depends
+          on component design, rendering costs and profiling; components should remain cohesive and avoid needless state
+          or re-renders.</p>
+      </div>
+    </section>
+
+    <h2 id="paper-tmc106-2023">TMC106 — January 2023 <span class="marks">MCA First Semester • Scripting Languages</span>
+    </h2>
+    <p class="note">3 hours • 100 marks • Each sub-question carries 10 marks.</p>
+
+    <section class="question">
+      <h3>Question 1</h3>
+      <div class="prompt"><strong>Question 1(a):</strong> Discuss the HTML5 audio and video elements with all the
+        attributes. How can a muted video be loaded and a thumbnail be shown for the video? <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(a): HTML5 audio and video</h3>
+        <p><code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> embed media without third-party plug-ins. Common
+          attributes include <code>src</code> (media URL), <code>controls</code> (browser controls),
+          <code>autoplay</code>, <code>loop</code>, <code>muted</code> and <code>preload</code> (<code>none</code>,
+          <code>metadata</code> or <code>auto</code>). Video additionally supports <code>width</code>,
+          <code>height</code> and <code>poster</code>, the poster-image thumbnail shown before playback. Multiple
+          <code>&lt;source&gt;</code> formats improve browser compatibility; <code>&lt;track&gt;</code> can provide
+          captions. Autoplay may be blocked and should not be assumed.</p>
+        <pre><code>&lt;video controls muted preload="metadata"
+       poster="images/lecture-thumbnail.jpg"
+       width="640" height="360"&gt;
+  &lt;source src="media/lecture.mp4" type="video/mp4"&gt;
+  &lt;track src="captions-en.vtt" kind="captions"
+         srclang="en" label="English"&gt;
+  Your browser does not support HTML video.
+&lt;/video&gt;
+
+&lt;audio controls preload="none"&gt;
+  &lt;source src="media/lecture.mp3" type="audio/mpeg"&gt;
+  Your browser does not support HTML audio.
+&lt;/audio&gt;</code></pre>
+        <p><code>muted</code> starts the video without sound; <code>poster</code> supplies its thumbnail. Use captions
+          for accessibility and avoid autoplaying sound.</p>
+      </div>
+      <div class="prompt"><strong>Question 1(b):</strong> What do you mean by Hypertext and Hyperlink? Give an example
+        to create internal and external hyperlinks in a web page. Create a menu bar and make the link targets open in a
+        new tab, self, and parent; also change the color of links on user click. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(b): Hypertext, hyperlinks and menu</h3>
+        <p>Hypertext is text containing references to related information. A hyperlink is the clickable reference,
+          commonly an anchor element. Internal links point to another page on the same site or to a fragment; external
+          links use another site’s URL. Targets are <code>_blank</code> (new browsing context), <code>_self</code>
+          (current context) and <code>_parent</code> (parent frame, or current context when there is no parent frame).
+          Use <code>:active</code> while a link is pressed and <code>:visited</code> after it has been visited.</p>
+        <pre><code>&lt;nav&gt;
+  &lt;a href="courses.html" target="_self"&gt;Courses&lt;/a&gt;
+  &lt;a href="https://www.example.org" target="_blank"
+     rel="noopener noreferrer"&gt;External site&lt;/a&gt;
+  &lt;a href="home.html" target="_parent"&gt;Parent frame&lt;/a&gt;
+  &lt;a href="#contact"&gt;Contact section&lt;/a&gt;
+&lt;/nav&gt;
+&lt;h2 id="contact"&gt;Contact&lt;/h2&gt;
+&lt;style&gt;
+  nav a { margin-right: 1rem; }
+  nav a:active { color: red; }
+  nav a:visited { color: purple; }
+&lt;/style&gt;</code></pre>
+        <p>Browsers may restrict styling of visited links to protect browsing privacy. The <code>rel</code> values
+          protect a page opened in a new tab from controlling the opener.</p>
+      </div>
+      <div class="prompt"><strong>Question 1(c):</strong> Explain table elements with their attributes in detail. Create
+        a table with a merged “Table Header”, columns Name, Roll No, Course, Section, and a “Table Footer”.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(c): HTML table structure</h3>
+        <p><code>&lt;table&gt;</code> groups tabular data; <code>&lt;caption&gt;</code> names it;
+          <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code> and <code>&lt;tfoot&gt;</code> group rows;
+          <code>&lt;tr&gt;</code> is a row; <code>&lt;th&gt;</code> is a header cell; and <code>&lt;td&gt;</code> is a
+          data cell. Use <code>colspan</code>/<code>rowspan</code> to span columns/rows, and <code>scope</code> on
+          headers to describe their relationship. Prefer CSS for borders and spacing rather than obsolete presentational
+          attributes.</p>
+        <pre><code>&lt;table&gt;
+  &lt;caption&gt;Class register&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th colspan="4"&gt;Table Header&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Name&lt;/th&gt;&lt;th scope="col"&gt;Roll No&lt;/th&gt;
+      &lt;th scope="col"&gt;Course&lt;/th&gt;&lt;th scope="col"&gt;Section&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Asha&lt;/td&gt;&lt;td&gt;101&lt;/td&gt;&lt;td&gt;MCA&lt;/td&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Ravi&lt;/td&gt;&lt;td&gt;102&lt;/td&gt;&lt;td&gt;MCA&lt;/td&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+  &lt;tfoot&gt;&lt;tr&gt;&lt;td colspan="4"&gt;Table Footer&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+      </div>
+
+      <h3>Question 2</h3>
+      <div class="prompt"><strong>Question 2(a):</strong> What are CSS selectors? Explain the types of selectors
+        briefly. Show the difference between ID and class selectors with a suitable example. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(a): CSS selectors</h3>
+        <p>A selector identifies the elements to which a CSS rule applies. Common types include universal
+          (<code>*</code>), type (<code>p</code>), class (<code>.note</code>), ID (<code>#header</code>), attribute
+          (<code>input[type="email"]</code>), combinators (<code>nav a</code>, <code>h2 + p</code>), and
+          pseudo-classes/elements (<code>:hover</code>, <code>::before</code>). A class is reusable across many elements
+          and an element may have several classes. An ID is intended to identify one element and has higher specificity.
+        </p>
+        <pre><code>.notice { color: navy; }       /* reusable class */
+#main-title { font-size: 2rem; } /* unique ID */
+&lt;p class="notice"&gt;Read this&lt;/p&gt;
+&lt;h1 id="main-title"&gt;Welcome&lt;/h1&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 2(b):</strong> Define pseudo-class and pseudo-elements in CSS. Design a web
+        page to show the word “hello” on mouse hover at the start of a paragraph; also create a link and list. Apply a
+        pseudo-class on the link and use nth-child to change the color of the second and fourth list items.
+        <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(b): Pseudo-classes and pseudo-elements</h3>
+        <p>A pseudo-class selects an element in a state or position, such as <code>:hover</code> or
+          <code>:nth-child()</code>. A pseudo-element styles a part of an element or inserts generated content, such as
+          <code>::before</code> and <code>::first-letter</code>.</p>
+        <pre><code>&lt;p class="intro"&gt;Move the pointer over this paragraph.&lt;/p&gt;
+&lt;a href="courses.html"&gt;Courses&lt;/a&gt;
+&lt;ul&gt;&lt;li&gt;One&lt;/li&gt;&lt;li&gt;Two&lt;/li&gt;&lt;li&gt;Three&lt;/li&gt;&lt;li&gt;Four&lt;/li&gt;&lt;/ul&gt;
+&lt;style&gt;
+  .intro:hover::before { content: "hello "; color: #145da0; }
+  a:hover, a:focus { color: crimson; }
+  li:nth-child(2), li:nth-child(4) { color: darkgreen; }
+&lt;/style&gt;</code></pre>
+        <p>Generated content is decorative and should not replace meaningful content required by assistive technology.
+        </p>
+      </div>
+      <div class="prompt"><strong>Question 2(c):</strong> Explain the benefits and types of CSS with a suitable example.
+        Apply text-formatting properties of CSS using internal, inline, and external CSS. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(c): CSS benefits, types and text formatting</h3>
+        <p>CSS separates presentation from content, promotes consistent reusable design, reduces repeated markup,
+          supports responsive layouts and simplifies site-wide maintenance. Styles may be inline, internal or external.
+          Text can be formatted with font family, size, weight and style; color; alignment; decoration; transform;
+          indent; letter/word spacing; line height; and shadow.</p>
+        <pre><code>&lt;link rel="stylesheet" href="text.css"&gt;
+&lt;style&gt;
+  .quote { font-family: Georgia, serif; font-size: 1.2rem;
+    font-weight: 600; font-style: italic; line-height: 1.6;
+    text-align: center; text-decoration: underline;
+    text-transform: capitalize; text-indent: 1em;
+    letter-spacing: .03em; word-spacing: .1em;
+    text-shadow: 1px 1px 2px #aaa; color: #234; }
+&lt;/style&gt;
+&lt;p class="quote" style="color: darkgreen;"&gt;sample text&lt;/p&gt;
+/* text.css: body { margin: 1rem; } */</code></pre>
+        <p>The paragraph demonstrates internal class rules and an inline color; the linked external file supplies shared
+          site rules. External CSS is usually easiest to maintain.</p>
+      </div>
+
+      <h3>Question 3</h3>
+      <div class="prompt"><strong>Question 3(a):</strong> Write a JavaScript that initializes an array called “course”
+        with names of five courses. Display the array in a list, and differentiate between concat() and join() with a
+        suitable example. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(a): Arrays, concat and join</h3>
+        <pre><code>const course = ["HTML", "CSS", "JavaScript", "PHP", "React"];
+const list = document.createElement("ul");
+course.forEach((name) =&gt; {
+  const item = document.createElement("li");
+  item.textContent = name;
+  list.append(item);
+});
+document.body.append(list);
+
+const more = course.concat(["Node.js"]); // returns a combined array
+const text = course.join(", ");          // returns one string</code></pre>
+        <p><code>concat()</code> returns a new array combining arrays/values and does not change the original.
+          <code>join(separator)</code> returns a string made from array items separated by the given separator (comma by
+          default).</p>
+      </div>
+      <div class="prompt"><strong>Question 3(b):</strong> What do you understand by form validation in JavaScript?
+        Validate an employee login form using regular expressions, where: (i) Username contains the pattern “EOO”; (ii)
+        Password is alphanumeric and length is 13; (iii) Email ID should be unique. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(b): Regex form validation</h3>
+        <p>Client validation gives quick feedback; it cannot guarantee an email is unique because users can bypass it.
+          Enforce uniqueness on the server with a database unique constraint and optionally query the server for
+          availability. Here “contains EOO” is treated case-insensitively and password length means exactly 13
+          characters.</p>
+        <pre><code>const usernameOK = /EOO/i.test(username);
+const passwordOK = /^[A-Za-z0-9]{13}$/.test(password);
+const emailOK = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+if (!usernameOK || !passwordOK || !emailOK) {
+  showError("Check username, 13-character password and email.");
+} else {
+  // POST to the server; verify uniqueness and all rules there.
+  fetch("/api/check-email", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email })
+  }).then(response =&gt; response.json())
+    .then(result =&gt; result.available
+      ? document.querySelector("#login").requestSubmit()
+      : showError("Email is already registered."));
+}</code></pre>
+        <p>Run the availability check before final submission in an actual form, handle network errors, and repeat
+          validation server-side.</p>
+      </div>
+      <div class="prompt"><strong>Question 3(c):</strong> What is JavaScript and why is it called an object-based
+        language? How does the JavaScript DOM work? Write a program to change paragraph content on button click using
+        DOM methods. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(c): JavaScript and DOM</h3>
+        <p>JavaScript is a high-level scripting language used in browsers and server runtimes. It is often called
+          object-based because objects are central and inherit behavior through prototypes; it also supports functions
+          and classes. The browser builds a DOM tree from a page and exposes it to JavaScript for selecting and updating
+          nodes.</p>
+        <pre><code>&lt;p id="message"&gt;Original paragraph&lt;/p&gt;
+&lt;button id="change" type="button"&gt;Change text&lt;/button&gt;
+&lt;script&gt;
+  document.getElementById("change").addEventListener("click", () =&gt; {
+    const paragraph = document.getElementById("message");
+    paragraph.textContent = "The paragraph has changed.";
+  });
+&lt;/script&gt;</code></pre>
+        <p>The event handler runs on a click; <code>textContent</code> updates the text node without parsing markup.</p>
+      </div>
+
+      <h3>Question 4</h3>
+      <div class="prompt"><strong>Question 4(a):</strong> What are jQuery and its features? Write a program to hide and
+        show text using jQuery in slow mode. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(a): jQuery hide and show</h3>
+        <p>jQuery is a JavaScript library offering concise DOM selection/manipulation, event handling, effects, and Ajax
+          utilities with cross-browser abstractions. Include the library, then run code after the DOM is ready. The
+          <code>"slow"</code> argument animates visibility over a longer duration.</p>
+        <pre><code>&lt;p id="text"&gt;This text can be hidden or shown.&lt;/p&gt;
+&lt;button id="hide"&gt;Hide&lt;/button&gt;
+&lt;button id="show"&gt;Show&lt;/button&gt;
+&lt;script src="https://code.jquery.com/jquery-3.7.1.min.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  $(function () {
+    $("#hide").on("click", function () { $("#text").hide("slow"); });
+    $("#show").on("click", function () { $("#text").show("slow"); });
+  });
+&lt;/script&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 4(b):</strong> How many selectors are present in jQuery? Write a program to
+        apply CSS to the second and fourth item of a list using a jQuery selector. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(b): jQuery selectors</h3>
+        <p>There is no fixed total number of jQuery selectors: jQuery accepts standard CSS selectors and adds selector
+          extensions. Common categories include basic, hierarchy/combinator, attribute, filter, child and form
+          selectors. Positional selectors are zero/one-index-sensitive; <code>:eq()</code> uses a zero-based index.</p>
+        <pre><code>&lt;ul id="items"&gt;
+  &lt;li&gt;First&lt;/li&gt;&lt;li&gt;Second&lt;/li&gt;
+  &lt;li&gt;Third&lt;/li&gt;&lt;li&gt;Fourth&lt;/li&gt;
+&lt;/ul&gt;
+&lt;script&gt;
+  $("#items li:eq(1), #items li:eq(3)")
+    .css({ color: "white", backgroundColor: "teal" });
+&lt;/script&gt;</code></pre>
+        <p>Alternatively, CSS-compatible <code>:nth-child(2)</code> and <code>:nth-child(4)</code> select the second and
+          fourth children.</p>
+      </div>
+      <div class="prompt"><strong>Question 4(c):</strong> What are events in jQuery? Apply the following events: (i)
+        Change the background color when the mouse enters an element. (ii) Change the font color on double-click. (iii)
+        Change the body background color on the keypress event. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(c): jQuery events</h3>
+        <p>Events represent user or browser actions. jQuery’s <code>.on()</code> registers a handler that runs when the
+          event occurs; event handlers can change styles or trigger other behavior.</p>
+        <pre><code>&lt;div id="box"&gt;Hover here; double-click here&lt;/div&gt;
+&lt;script&gt;
+  $("#box").on("mouseenter", function () {
+    $(this).css("background-color", "lightyellow");
+  }).on("dblclick", function () {
+    $(this).css("color", "blue");
+  });
+  $(document).on("keypress", function () {
+    $("body").css("background-color", "aliceblue");
+  });
+&lt;/script&gt;</code></pre>
+        <p>The paper requests <code>keypress</code>; modern interfaces usually prefer <code>keydown</code>, which also
+          covers keys that do not produce printable characters.</p>
+      </div>
+
+      <h3>Question 5</h3>
+      <div class="prompt"><strong>Question 5(a):</strong> What is an array in PHP? Explain the types of arrays in PHP in
+        detail. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(a): PHP array types</h3>
+        <p>PHP arrays are ordered maps. An indexed array uses numeric keys, an associative array uses named keys, and a
+          multidimensional array contains nested arrays. All can be traversed with <code>foreach</code>.</p>
+        <pre><code>&lt;?php
+$indexed = ['HTML', 'CSS'];
+echo $indexed[0];
+foreach ($indexed as $value) { echo $value; }
+
+$student = ['name' =&gt; 'Asha', 'roll' =&gt; 101];
+echo $student['name'];
+foreach ($student as $key =&gt; $value) { echo "$key: $value"; }
+
+$rows = [['name' =&gt; 'Asha', 'marks' =&gt; 86],
+         ['name' =&gt; 'Ravi', 'marks' =&gt; 74]];
+foreach ($rows as $row) { echo $row['name'] . $row['marks']; }
+?&gt;</code></pre>
+        <p>Nested values are accessed by chaining keys, for example <code>$rows[0]['marks']</code>. Escape values before
+          displaying them in HTML.</p>
+      </div>
+      <div class="prompt"><strong>Question 5(b):</strong> How do you create database connectivity in PHP using MySQL?
+        Write a program to create a database named “MCA” and a table named “student” with fields “roll_no”, “name”, and
+        “age”, where roll_no is a primary key, and insert values from user input. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(b): MySQL connection, table and insert</h3>
+        <p>Connect with MySQLi, check errors, create the database/table, then use a prepared statement for user input.
+          Keep database credentials outside source control and validate data on the server.</p>
+        <pre><code>&lt;?php
+$db = new mysqli('localhost', getenv('DB_USER'), getenv('DB_PASSWORD'));
+if ($db-&gt;connect_errno) { throw new RuntimeException('DB connection failed'); }
+$db-&gt;query('CREATE DATABASE IF NOT EXISTS MCA');
+$db-&gt;select_db('MCA');
+$db-&gt;query('CREATE TABLE IF NOT EXISTS student (
+  roll_no INT PRIMARY KEY, name VARCHAR(100) NOT NULL, age INT NOT NULL
+)');
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $roll = filter_input(INPUT_POST, 'roll_no', FILTER_VALIDATE_INT);
+    $name = trim($_POST['name'] ?? '');
+    $age = filter_input(INPUT_POST, 'age', FILTER_VALIDATE_INT);
+    if (!$roll || $name === '' || !$age || $age &lt; 1) {
+        http_response_code(400); exit('Enter valid values.');
+    }
+    $stmt = $db-&gt;prepare(
+        'INSERT INTO student (roll_no, name, age) VALUES (?, ?, ?)'
+    );
+    $stmt-&gt;bind_param('isi', $roll, $name, $age);
+    $stmt-&gt;execute();
+    echo 'Student saved.';
+}
+?&gt;
+&lt;form method="post"&gt;
+  &lt;input name="roll_no" type="number" placeholder="Roll no" required&gt;
+  &lt;input name="name" placeholder="Name" required&gt;
+  &lt;input name="age" type="number" min="1" placeholder="Age" required&gt;
+  &lt;button&gt;Save&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 5(c):</strong> What is the difference between GET and POST methods in PHP?
+        Write a program to upload an image and save it in a specified folder in PHP. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(c): GET, POST and image upload</h3>
+        <p>GET places parameters in the URL and is intended for safe retrieval; PHP reads them through
+          <code>$_GET</code>. POST sends data in the request body and is commonly used for state-changing submissions;
+          PHP reads normal form fields through <code>$_POST</code> and uploads through <code>$_FILES</code>. POST is not
+          encryption—use HTTPS. Upload forms require <code>multipart/form-data</code>.</p>
+        <pre><code>&lt;form method="post" enctype="multipart/form-data"&gt;
+  &lt;input type="file" name="image" accept="image/*" required&gt;
+  &lt;button&gt;Upload&lt;/button&gt;
+&lt;/form&gt;
+&lt;?php
+if ($_SERVER['REQUEST_METHOD'] === 'POST' &amp;&amp; isset($_FILES['image'])) {
+    $file = $_FILES['image'];
+    $maxBytes = 2 * 1024 * 1024;
+    $allowed = ['image/jpeg' =&gt; 'jpg', 'image/png' =&gt; 'png'];
+    $mime = (new finfo(FILEINFO_MIME_TYPE))-&gt;file($file['tmp_name']);
+    if ($file['error'] !== UPLOAD_ERR_OK || $file['size'] &gt; $maxBytes
+        || !isset($allowed[$mime])) {
+        http_response_code(400); exit('Invalid image.');
+    }
+    $name = bin2hex(random_bytes(16)) . '.' . $allowed[$mime];
+    $destination = __DIR__ . '/uploads/' . $name;
+    if (!move_uploaded_file($file['tmp_name'], $destination)) {
+        throw new RuntimeException('Could not save uploaded image.');
+    }
+    echo 'Upload successful.';
+}
+?&gt;</code></pre>
+        <p>In production, create the destination safely, store uploads outside executable web paths where possible,
+          enforce authorization/CSRF controls, and never trust the client filename or declared MIME type.</p>
+      </div>
+    </section>
+    <h2 id="paper-tmc304-2023">TMC304 — December 2023 <span class="marks">MCA Third Semester • Full Stack Web
+        Development</span></h2>
+    <p class="note">3 hours • 100 marks • Each sub-question carries 10 marks.</p>
+
+    <section class="question">
+      <h3>Question 1</h3>
+      <div class="prompt"><strong>Question 1(a):</strong> What do you understand by “full stack development”? Explain
+        the layers of the web development process in detail. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(a): Full-stack development layers</h3>
+        <p>Full-stack development covers the client-facing interface, server-side application and data services needed
+          to deliver a web product. The layers commonly include: (1) <strong>presentation</strong>—HTML, CSS and UI
+          components; (2) <strong>client logic</strong>—interaction, validation and API calls; (3) <strong>web/API
+            layer</strong>—HTTP routing, request parsing and responses; (4) <strong>application/business
+            layer</strong>—domain rules, authentication and authorization; (5) <strong>data layer</strong>—database
+          queries, transactions and persistence; and (6) <strong>deployment/operations</strong>—hosting, configuration,
+          monitoring, security and updates.</p>
+        <p>For an online bookstore, a browser renders products, a server validates an order, business logic checks
+          stock, the database stores the order, and deployment makes the service accessible. A full-stack developer may
+          work across these layers while respecting their boundaries and coordinating with specialists.</p>
+      </div>
+      <div class="prompt"><strong>Question 1(b):</strong> Explain the components of full-stack development in detail
+        with a proper example. What is the scope of a full-stack developer in the industry? Explain in detail.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(b): Components, example and industry scope</h3>
+        <p>A full-stack application combines a front end (UI and browser logic), back end (HTTP API and business rules),
+          database (persistent data), and infrastructure (hosting, networking, security and monitoring). For a
+          student-registration app, React or HTML renders a form; a server validates submissions and enforces
+          permissions; a relational database stores students; and a cloud or on-premises host runs the application.</p>
+        <p>Full-stack developers may design interfaces, implement endpoints, model data, integrate services, write
+          tests, deploy releases and investigate production issues. This breadth is valuable in startups, product teams,
+          agencies and small cross-functional groups. It does not mean one person must be expert in every specialty:
+          complex security, data engineering, accessibility, UX and large-scale operations often require dedicated
+          expertise. Strong fundamentals, communication, testing and continuous learning matter more than knowing many
+          frameworks superficially.</p>
+      </div>
+      <div class="prompt"><strong>Question 1(c):</strong> Explain the HTTP request-response header with a proper
+        diagram. Demonstrate the use of the XMLHttpRequest (XHR) object for a request-response from the server.
+        <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(c): HTTP headers and XHR</h3>
+        <p>HTTP uses a client request and server response. Each message has a start line, headers, a blank line and
+          optionally a body. Request headers describe preferences, content type or credentials; response headers
+          describe content type, caching and other response metadata. Status codes report the outcome.</p>
+        <pre><code>Browser                         Server
+  |--- GET /api/courses ---------&gt;|
+  |    Accept: application/json  |
+  |&lt;-- 200 OK -------------------|
+  |    Content-Type: application/json
+  |    [{"name":"Web"}]          |</code></pre>
+        <pre><code>const xhr = new XMLHttpRequest();
+xhr.open("GET", "/api/courses");
+xhr.setRequestHeader("Accept", "application/json");
+xhr.onload = () =&gt; {
+  if (xhr.status &gt;= 200 &amp;&amp; xhr.status &lt; 300) {
+    const courses = JSON.parse(xhr.responseText);
+    console.log(courses);
+  } else {
+    console.error("Request failed:", xhr.status);
+  }
+};
+xhr.onerror = () =&gt; console.error("Network error");
+xhr.send();</code></pre>
+        <p>XHR’s <code>open()</code> configures the method and URL; handlers process success or failure;
+          <code>send()</code> dispatches the request. Same-origin policy and CORS govern cross-origin requests.</p>
+      </div>
+
+      <h3>Question 2</h3>
+      <div class="prompt"><strong>Question 2(a):</strong> What do you understand by drag and drop in HTML5? Write a
+        program to drag four images of different places and correctly drop them into four &lt;div&gt; elements labelled
+        with the place names. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(a): HTML drag and drop</h3>
+        <p>HTML drag-and-drop events let a user drag an item and drop it on a permitted target. Set
+          <code>draggable="true"</code>, save an identifier in <code>dataTransfer</code> on <code>dragstart</code>,
+          cancel <code>dragover</code>’s default behavior to allow dropping, and read the identifier on
+          <code>drop</code>. Provide text labels and keyboard-accessible alternatives in a complete application.</p>
+        <pre><code>&lt;img id="taj" src="taj.jpg" alt="Taj Mahal" draggable="true"&gt;
+&lt;img id="tower" src="tower.jpg" alt="Eiffel Tower" draggable="true"&gt;
+&lt;div class="target" data-place="taj"&gt;Taj Mahal&lt;/div&gt;
+&lt;div class="target" data-place="tower"&gt;Eiffel Tower&lt;/div&gt;
+&lt;script&gt;
+  document.querySelectorAll("img[draggable]").forEach((image) =&gt; {
+    image.addEventListener("dragstart", (event) =&gt; {
+      event.dataTransfer.setData("text/plain", image.id);
+    });
+  });
+  document.querySelectorAll(".target").forEach((target) =&gt; {
+    target.addEventListener("dragover", (event) =&gt; event.preventDefault());
+    target.addEventListener("drop", (event) =&gt; {
+      event.preventDefault();
+      const image = document.getElementById(
+        event.dataTransfer.getData("text/plain")
+      );
+      if (image &amp;&amp; image.id === target.dataset.place) target.append(image);
+    });
+  });
+&lt;/script&gt;</code></pre>
+        <p>Repeat the image and target pattern for four places; the matching IDs and <code>data-place</code> values
+          determine whether a drop is correct.</p>
+      </div>
+      <div class="prompt"><strong>Question 2(b):</strong> Write a program to 3D-transform an element and rotate it 3D by
+        45 degrees; move horizontally and vertically 200px from the original position on mouse hover, show a smooth
+        transition, and set transform-origin to center-center. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(b): 3D transform and transition</h3>
+        <p>CSS transforms can translate and rotate an element without changing normal document flow.
+          <code>transform-origin: center center</code> sets the transform pivot; <code>transition</code> animates
+          between the default and hover transforms.</p>
+        <pre><code>.stage { perspective: 800px; }
+.tile {
+  width: 140px; height: 100px;
+  transform-origin: center center;
+  transition: transform 800ms ease;
+}
+.tile:hover {
+  transform: translate3d(200px, 200px, 0)
+             rotate3d(1, 1, 1, 45deg);
+}</code></pre>
+        <p><code>translate3d</code> moves the tile 200 CSS pixels on both axes. <code>rotate3d(1,1,1,45deg)</code>
+          rotates around a 3D axis; perspective makes depth more apparent. Ensure the stage has enough space so the
+          translated element does not overlap important content.</p>
+      </div>
+      <div class="prompt"><strong>Question 2(c):</strong> What is canvas in HTML5? Write a program to create a
+        rectangle, draw a diagonal line inside it, and write “Hello MCA” inside the rectangle with a blur effect.
+        <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(c): Canvas drawing</h3>
+        <p><code>&lt;canvas&gt;</code> is a resolution-dependent bitmap drawing surface controlled through JavaScript.
+          Its 2D context offers paths, shapes, text and image operations. Canvas pixels do not automatically provide
+          semantic text or accessibility; include fallback content or an equivalent DOM description.</p>
+        <pre><code>&lt;canvas id="art" width="360" height="180"&gt;
+  Rectangle with a diagonal and the text Hello MCA
+&lt;/canvas&gt;
+&lt;script&gt;
+  const ctx = document.getElementById("art").getContext("2d");
+  ctx.strokeStyle = "#145da0";
+  ctx.strokeRect(20, 20, 320, 140);
+  ctx.beginPath();
+  ctx.moveTo(20, 20);
+  ctx.lineTo(340, 160);
+  ctx.stroke();
+  ctx.filter = "blur(2px)";
+  ctx.font = "bold 28px sans-serif";
+  ctx.fillStyle = "#222";
+  ctx.fillText("Hello MCA", 90, 100);
+  ctx.filter = "none";
+&lt;/script&gt;</code></pre>
+      </div>
+
+      <h3>Question 3</h3>
+      <div class="prompt"><strong>Question 3(a):</strong> What do you mean by two-way data binding in AngularJS? Apply
+        two-way data binding to: (i) change the webpage background color according to a text-field value, (ii) change
+        paragraph font size and color according to text-field values, and (iii) create a drop-down list and display its
+        selected value as a heading. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(a): AngularJS two-way binding</h3>
+        <p>AngularJS 1.x two-way binding synchronizes a model and its view: user input updates the model and expressions
+          update the view. <code>ng-model</code> binds controls; <code>ng-style</code> applies styles; expressions
+          display selected values.</p>
+        <pre><code>&lt;div ng-app="demo" ng-controller="Main"&gt;
+  &lt;input ng-model="bg" placeholder="Background color"&gt;
+  &lt;input ng-model="fontColor" placeholder="Text color"&gt;
+  &lt;input ng-model="fontSize" type="number" min="8" max="48"&gt;
+  &lt;select ng-model="choice"
+          ng-options="x for x in options"&gt;&lt;/select&gt;
+  &lt;h2&gt;{{choice}}&lt;/h2&gt;
+  &lt;p ng-style="{color: fontColor, fontSize: fontSize + 'px'}"&gt;
+    Preview paragraph
+  &lt;/p&gt;
+  &lt;div ng-style="{backgroundColor: bg}"&gt;Background preview&lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+angular.module("demo", []).controller("Main", function ($scope) {
+  $scope.bg = "#ffffff"; $scope.fontColor = "#222222";
+  $scope.fontSize = 18; $scope.options = ["HTML", "CSS", "JavaScript"];
+  $scope.choice = $scope.options[0];
+});
+&lt;/script&gt;</code></pre>
+        <p>Validate allowable colors and font sizes in production; binding should not be used as a substitute for input
+          validation.</p>
+      </div>
+      <div class="prompt"><strong>Question 3(b):</strong> What are the directives in AngularJS? Explain the MVC
+        architecture of AngularJS. Write a program to create an array of objects and display the values in tabular form.
+        <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(b): Directives, MVC and table</h3>
+        <p>AngularJS directives are special attributes/elements that extend HTML behavior, such as <code>ng-app</code>,
+          <code>ng-model</code>, <code>ng-repeat</code> and custom directives. In its MVC-like pattern, the model holds
+          data, the view is the HTML template, and controllers coordinate view behavior; two-way binding keeps model and
+          view synchronized.</p>
+        <pre><code>&lt;div ng-app="demo" ng-controller="Students"&gt;
+  &lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Roll&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr ng-repeat="s in students"&gt;
+      &lt;td&gt;{{s.name}}&lt;/td&gt;&lt;td&gt;{{s.roll}}&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+&lt;script&gt;
+angular.module("demo", []).controller("Students", function ($scope) {
+  $scope.students = [
+    {name: "Asha", roll: 101}, {name: "Ravi", roll: 102}
+  ];
+});
+&lt;/script&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 3(c):</strong> What do you mean by AngularJS services? View the following
+        model data on the webpage: (i) URL of the webpage, (ii) protocol used, and (iii) host. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(c): AngularJS services and location data</h3>
+        <p>AngularJS services are reusable singleton objects/functions provided through dependency injection. Built-in
+          services such as <code>$location</code> expose browser location information; services can also encapsulate
+          shared application or API logic.</p>
+        <pre><code>&lt;div ng-app="demo" ng-controller="LocationInfo"&gt;
+  &lt;p&gt;URL: {{url}}&lt;/p&gt;
+  &lt;p&gt;Protocol: {{protocol}}&lt;/p&gt;
+  &lt;p&gt;Host: {{host}}&lt;/p&gt;
+&lt;/div&gt;
+&lt;script&gt;
+angular.module("demo", []).controller("LocationInfo",
+  function ($scope, $location) {
+    $scope.url = $location.absUrl();
+    $scope.protocol = $location.protocol();
+    $scope.host = $location.host();
+  });
+&lt;/script&gt;</code></pre>
+        <p>These values reflect the URL visible to the client and should not be trusted for server-side security
+          decisions.</p>
+      </div>
+
+      <h3>Question 4</h3>
+      <div class="prompt"><strong>Question 4(a):</strong> What is a component in React? Create two components and render
+        the JSX elements of the components on the webpage. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(a): React components</h3>
+        <p>A React component is a reusable unit that receives props and returns UI, commonly written as a function
+          returning JSX. Components compose into larger interfaces and can own or receive state.</p>
+        <pre><code>function Welcome() {
+  return &lt;h1&gt;Welcome to the course&lt;/h1&gt;;
+}
+function CourseInfo() {
+  return &lt;p&gt;Full Stack Web Development&lt;/p&gt;;
+}
+function App() {
+  return &lt;main&gt;&lt;Welcome /&gt;&lt;CourseInfo /&gt;&lt;/main&gt;;
+}
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(&lt;App /&gt;);</code></pre>
+        <p>The host HTML needs a root element and React/ReactDOM imports (or bundled modules). JSX is transformed by the
+          build tool into JavaScript calls.</p>
+      </div>
+      <div class="prompt"><strong>Question 4(b):</strong> What do you understand by Virtual DOM? Differentiate between
+        Real DOM and Virtual DOM with an example. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(b): Real DOM and Virtual DOM</h3>
+        <p>The Real DOM is the browser’s live document tree; changing it can trigger style calculation, layout and
+          painting. React’s Virtual DOM is an in-memory description of the desired UI. React compares successive
+          descriptions and commits necessary DOM updates through reconciliation. This can reduce redundant mutations,
+          but it does not mean the Virtual DOM itself is always faster than direct DOM code.</p>
+        <pre><code>function Counter({ count }) {
+  return &lt;p&gt;Count: {count}&lt;/p&gt;;
+}</code></pre>
+        <p>When <code>count</code> changes, React renders a new description, compares it with the previous one, and
+          updates the affected text node. Direct DOM code would locate the node and change its text manually; React
+          manages that synchronization declaratively.</p>
+      </div>
+      <div class="prompt"><strong>Question 4(c):</strong> Write a ReactJS program to create three modules for addition,
+        subtraction and multiplication in a file, export all the modules, import them in index.js, and display the
+        values of the modules on the webpage. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(c): Export and import React modules</h3>
+        <p>Named exports make each arithmetic operation reusable in another module.</p>
+        <pre><code>// operations.js
+export const add = (a, b) =&gt; a + b;
+export const subtract = (a, b) =&gt; a - b;
+export const multiply = (a, b) =&gt; a * b;
+
+// index.js (application entry)
+import React from "react";
+import { createRoot } from "react-dom/client";
+import { add, subtract, multiply } from "./operations.js";
+
+function App() {
+  const a = 12, b = 4;
+  return &lt;main&gt;
+    &lt;p&gt;Addition: {add(a, b)}&lt;/p&gt;
+    &lt;p&gt;Subtraction: {subtract(a, b)}&lt;/p&gt;
+    &lt;p&gt;Multiplication: {multiply(a, b)}&lt;/p&gt;
+  &lt;/main&gt;;
+}
+createRoot(document.getElementById("root")).render(&lt;App /&gt;);</code></pre>
+        <p>A React project’s module-aware bundler resolves these imports and transforms JSX for the browser.</p>
+      </div>
+
+      <h3>Question 5</h3>
+      <div class="prompt"><strong>Question 5(a):</strong> Differentiate between cookies and session. Write a PHP program
+        displaying a login form containing username and password. On submitting the form, display user information if a
+        session has already started; otherwise display the message “please login again”. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(a): Cookies, sessions and login state</h3>
+        <p>Cookies are small values stored by the browser and sent with matching requests; they have an expiry and are
+          visible to the client. A PHP session stores state on the server and normally uses a session ID cookie to
+          associate requests with that state. Sessions are better for authentication state, but need secure cookie
+          settings, HTTPS, ID regeneration and authorization checks.</p>
+        <pre><code>&lt;?php
+session_start();
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $user = trim($_POST['username'] ?? '');
+    $pass = $_POST['password'] ?? '';
+    // Demo only; use a database and password_verify() in practice.
+    if ($user === 'student' &amp;&amp; $pass === 'demo-password') {
+        session_regenerate_id(true);
+        $_SESSION['user'] = $user;
+    }
+}
+if (isset($_SESSION['user'])) {
+    echo 'Welcome, ' . htmlspecialchars($_SESSION['user'], ENT_QUOTES, 'UTF-8');
+} else {
+    echo 'Please login again.';
+}
+?&gt;
+&lt;form method="post"&gt;
+  &lt;input name="username" required&gt;
+  &lt;input name="password" type="password" required&gt;
+  &lt;button&gt;Log in&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        <p>The demo credentials are not suitable for real use. Store password hashes, handle logout and protect
+          state-changing requests against CSRF.</p>
+      </div>
+      <div class="prompt"><strong>Question 5(b):</strong> Write a PHP program to upload an image and save the file on
+        the server. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(b): PHP image upload</h3>
+        <p>Use a multipart form and inspect the server-side uploaded file. Validate the upload status, size and actual
+          MIME type; generate a safe filename and move it using PHP’s upload API.</p>
+        <pre><code>&lt;form method="post" enctype="multipart/form-data"&gt;
+  &lt;input type="file" name="photo" accept="image/png,image/jpeg" required&gt;
+  &lt;button&gt;Upload&lt;/button&gt;
+&lt;/form&gt;
+&lt;?php
+if (isset($_FILES['photo']) &amp;&amp; $_FILES['photo']['error'] === UPLOAD_ERR_OK) {
+    $tmp = $_FILES['photo']['tmp_name'];
+    $mime = (new finfo(FILEINFO_MIME_TYPE))-&gt;file($tmp);
+    $types = ['image/jpeg' =&gt; 'jpg', 'image/png' =&gt; 'png'];
+    if ($_FILES['photo']['size'] &gt; 2 * 1024 * 1024 || !isset($types[$mime])) {
+        http_response_code(400); exit('Invalid file.');
+    }
+    $file = bin2hex(random_bytes(16)) . '.' . $types[$mime];
+    if (!move_uploaded_file($tmp, __DIR__ . '/uploads/' . $file)) {
+        throw new RuntimeException('Upload failed.');
+    }
+    echo 'Image saved.';
+}
+?&gt;</code></pre>
+        <p>Create the uploads directory with restricted permissions and prefer storage outside executable web paths. Do
+          not trust the original filename or the browser-provided content type.</p>
+      </div>
+      <div class="prompt"><strong>Question 5(c):</strong> Write a PHP program to create a student registration form
+        containing name, roll number, course, and semester information, save the student-entered information on the
+        server, and display it on the webpage in tabular form. Consider roll number as a primary key and make all fields
+        mandatory. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(c): Student registration with a primary key</h3>
+        <p>Store submissions in a database rather than a PHP variable so data persists across requests. Mark fields
+          required in HTML, validate again in PHP, use a primary-key constraint to prevent duplicate roll numbers, and
+          use prepared statements.</p>
+        <pre><code>&lt;form method="post"&gt;
+  &lt;input name="name" required placeholder="Name"&gt;
+  &lt;input name="roll" required placeholder="Roll number"&gt;
+  &lt;input name="course" required placeholder="Course"&gt;
+  &lt;input name="semester" required placeholder="Semester"&gt;
+  &lt;button&gt;Register&lt;/button&gt;
+&lt;/form&gt;
+&lt;?php
+$db = new mysqli('localhost', getenv('DB_USER'), getenv('DB_PASSWORD'), 'college');
+if ($db-&gt;connect_errno) { throw new RuntimeException('Database unavailable'); }
+$db-&gt;query('CREATE TABLE IF NOT EXISTS students (
+  roll VARCHAR(30) PRIMARY KEY, name VARCHAR(100) NOT NULL,
+  course VARCHAR(100) NOT NULL, semester VARCHAR(30) NOT NULL
+)');
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $values = [trim($_POST['roll'] ?? ''), trim($_POST['name'] ?? ''),
+      trim($_POST['course'] ?? ''), trim($_POST['semester'] ?? '')];
+    if (in_array('', $values, true)) { http_response_code(400); exit('All fields required'); }
+    $stmt = $db-&gt;prepare('INSERT INTO students VALUES (?, ?, ?, ?)');
+    $stmt-&gt;bind_param('ssss', $values[0], $values[1], $values[2], $values[3]);
+    $stmt-&gt;execute();
+}
+$result = $db-&gt;query('SELECT roll,name,course,semester FROM students ORDER BY roll');
+echo '&lt;table&gt;&lt;tr&gt;&lt;th&gt;Roll&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Course&lt;/th&gt;&lt;th&gt;Semester&lt;/th&gt;&lt;/tr&gt;';
+while ($row = $result-&gt;fetch_assoc()) {
+    echo '&lt;tr&gt;';
+    foreach ($row as $value) echo '&lt;td&gt;' . htmlspecialchars($value, ENT_QUOTES, 'UTF-8') . '&lt;/td&gt;';
+    echo '&lt;/tr&gt;';
+}
+echo '&lt;/table&gt;';
+?&gt;</code></pre>
+        <p>Production code should handle duplicate-key and other database errors without exposing internal details.</p>
+      </div>
+    </section>
+    <section class="question" id="paper-tmc305-2022">
+      <h2>TMC305 — December 2022 <span class="marks">MCA Third Semester • Full Stack Web Development</span></h2>
+      <p class="note">3 hours • 100 marks • Each sub-question carries 10 marks.</p>
+
+      <h3>Question 1</h3>
+      <div class="prompt"><strong>Question 1(a):</strong> What are the new features of HTML5? Explain the new form controls in Web Form 2.0 with a proper example. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(a): HTML5 and Web Form 2.0</h3>
+        <p>HTML5 added semantic elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> and <code>&lt;article&gt;</code>; native audio/video, canvas, browser storage and APIs; and improved forms. Newer form controls include <code>email</code>, <code>url</code>, <code>number</code>, <code>date</code>, <code>range</code>, <code>color</code> and <code>search</code>. Attributes such as <code>required</code>, <code>placeholder</code>, <code>min</code>, <code>max</code> and <code>pattern</code> add user-friendly constraints. Browser-side validation must always be repeated on the server.</p>
+        <pre><code>&lt;form action="/register" method="post"&gt;
+  &lt;label&gt;Email
+    &lt;input type="email" name="email" required
+           placeholder="name@example.com"&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Age
+    &lt;input type="number" name="age" min="16" max="100" required&gt;
+  &lt;/label&gt;
+  &lt;label&gt;Start date
+    &lt;input type="date" name="start_date"&gt;
+  &lt;/label&gt;
+  &lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 1(b):</strong> What is geolocation in HTML5? How does HTML5 geolocation work? Explain with the help of a code snippet. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(b): Geolocation API</h3>
+        <p>The Geolocation API lets a browser request the user’s location from device/browser sources. It requires user permission and generally a secure context (HTTPS; localhost is treated specially). Results are asynchronous and can fail if permission is denied or location is unavailable.</p>
+        <pre><code>&lt;button id="locate"&gt;Show my location&lt;/button&gt;
+&lt;p id="result" role="status"&gt;&lt;/p&gt;
+&lt;script&gt;
+  document.getElementById("locate").addEventListener("click", () =&gt; {
+    const output = document.getElementById("result");
+    if (!navigator.geolocation) {
+      output.textContent = "Geolocation is not supported.";
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(
+      (position) =&gt; {
+        output.textContent =
+          `Latitude ${position.coords.latitude}, longitude ${position.coords.longitude}`;
+      },
+      (error) =&gt; { output.textContent = error.message; },
+      { timeout: 10000 }
+    );
+  });
+&lt;/script&gt;</code></pre>
+        <p>Request location only when needed, explain why, and avoid storing precise location unnecessarily.</p>
+      </div>
+      <div class="prompt"><strong>Question 1(c):</strong> What is the use of web storage in HTML5? Differentiate between web storage and cookies. Write a program to create local storage. <em>(CO1)</em></div>
+      <div class="answer">
+        <h3>Answer 1(c): Web Storage and cookies</h3>
+        <p>Web Storage provides origin-scoped key/value storage: <code>localStorage</code> persists until cleared, while <code>sessionStorage</code> lasts for the tab session. Cookies are smaller, have expiry/path/domain rules, and are sent with matching HTTP requests. Web Storage is not automatically sent to the server and usually offers more space. Neither is appropriate for secrets accessible to injected scripts.</p>
+        <pre><code>localStorage.setItem("theme", "dark");
+const theme = localStorage.getItem("theme");
+document.body.dataset.theme = theme || "light";
+localStorage.removeItem("theme");</code></pre>
+        <p>Values are strings; use JSON serialization for structured data.</p>
+      </div>
+
+      <h3>Question 2</h3>
+      <div class="prompt"><strong>Question 2(a):</strong> What is the Bootstrap grid system? How many classes are present in the Bootstrap grid system? Explain with a suitable example. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(a): Bootstrap grid</h3>
+        <p>Bootstrap’s responsive grid uses containers, rows and columns. In Bootstrap 5, each row is divided into 12 columns at a breakpoint. Responsive class families include <code>.col</code>, <code>.col-*</code>, <code>.col-sm-*</code>, <code>.col-md-*</code>, <code>.col-lg-*</code>, <code>.col-xl-*</code> and <code>.col-xxl-*</code>; there is no version-independent fixed total count of grid classes.</p>
+        <pre><code>&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-12 col-md-8"&gt;Main content&lt;/div&gt;
+    &lt;div class="col-12 col-md-4"&gt;Sidebar&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <p>At small widths both items take the full row; from the medium breakpoint they use 8/12 and 4/12. Include the Bootstrap stylesheet and confirm the version used in the course.</p>
+      </div>
+      <div class="prompt"><strong>Question 2(b):</strong> Explain CSS positioning properties in detail. Create a webpage containing four &lt;div&gt; elements and implement CSS positioning properties to position them and create layers from one to four where z-index can vary accordingly. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(b): CSS positioning and z-index</h3>
+        <p><code>static</code> is normal flow; <code>relative</code> offsets an element while retaining its space; <code>absolute</code> positions against the nearest positioned ancestor and leaves flow; <code>fixed</code> is viewport-relative; and <code>sticky</code> switches from normal flow behavior at a scroll threshold. <code>z-index</code> controls stacking within a stacking context.</p>
+        <pre><code>.stage { position: relative; height: 240px; }
+.layer { position: absolute; width: 140px; height: 100px; padding: 8px; }
+.one   { top: 0;  left: 0;  z-index: 1; background: #dbeafe; }
+.two   { top: 20px; left: 30px; z-index: 2; background: #bfdbfe; }
+.three { top: 40px; left: 60px; z-index: 3; background: #93c5fd; }
+.four  { top: 60px; left: 90px; z-index: 4; background: #60a5fa; }</code></pre>
+        <pre><code>&lt;div class="stage"&gt;
+  &lt;div class="layer one"&gt;Layer 1&lt;/div&gt;
+  &lt;div class="layer two"&gt;Layer 2&lt;/div&gt;
+  &lt;div class="layer three"&gt;Layer 3&lt;/div&gt;
+  &lt;div class="layer four"&gt;Layer 4&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <p>All four absolutely positioned elements overlap; increasing z-index draws the later layer above the earlier ones.</p>
+      </div>
+      <div class="prompt"><strong>Question 2(c):</strong> What is animation in CSS? Write a program to bind the “sample” animation to a &lt;div&gt;. It should last 4 seconds and gradually change the background color from red to green to yellow, retaining the final style when the animation ends. <em>(CO2)</em></div>
+      <div class="answer">
+        <h3>Answer 2(c): CSS animation</h3>
+        <p>CSS animations apply keyframe-defined property changes over time. Duration controls the time span and <code>animation-fill-mode: forwards</code> retains the final keyframe.</p>
+        <pre><code>.box {
+  width: 180px; height: 100px;
+  animation: sample 4s linear forwards;
+}
+@keyframes sample {
+  0% { background-color: red; }
+  50% { background-color: green; }
+  100% { background-color: yellow; }
+}
+&lt;div class="box"&gt;Color animation&lt;/div&gt;</code></pre>
+        <p>Respect reduced-motion preferences when animation is nonessential.</p>
+      </div>
+
+      <h3>Question 3</h3>
+      <div class="prompt"><strong>Question 3(a):</strong> What is the use of regular expressions in JavaScript? Validate a student registration form using regular expressions, where: (i) username contains “GEHU” as a pattern, (ii) password should be alphanumeric, and (iii) phone number is valid. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(a): Regular expression validation</h3>
+        <p>Regular expressions describe patterns for matching, validation and replacement. This example requires GEHU anywhere in the username (case-insensitive), an alphanumeric password, and assumes a 10-digit local phone number; adapt the phone rule to the country.</p>
+        <pre><code>const validName = /GEHU/i.test(username);
+const validPassword = /^[A-Za-z0-9]+$/.test(password);
+const validPhone = /^\d{10}$/.test(phone);
+const errors = [];
+if (!validName) errors.push("Username must contain GEHU.");
+if (!validPassword) errors.push("Password must be alphanumeric.");
+if (!validPhone) errors.push("Enter a 10-digit phone number.");
+if (errors.length) {
+  document.querySelector("#errors").textContent = errors.join(" ");
+} else {
+  // Submit; repeat all checks on the server.
+}</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 3(b):</strong> What are the directives in AngularJS? Explain the MVC architecture of AngularJS in detail. Write a program to show two-way data binding using AngularJS directives. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(b): AngularJS directives and MVC</h3>
+        <p>Directives add behavior to HTML: <code>ng-app</code> starts an app, <code>ng-controller</code> attaches controller logic, <code>ng-model</code> binds input to a model, and <code>ng-bind</code> displays a value. In AngularJS’s MVC-like structure, the model holds data, the view is the template, and the controller coordinates behavior. Two-way binding synchronizes view and model.</p>
+        <pre><code>&lt;div ng-app="demo" ng-controller="Profile"&gt;
+  &lt;input ng-model="name"&gt;
+  &lt;p&gt;Hello, &lt;span ng-bind="name"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;script&gt;
+angular.module("demo", []).controller("Profile", function ($scope) {
+  $scope.name = "Student";
+});
+&lt;/script&gt;</code></pre>
+      </div>
+      <div class="prompt"><strong>Question 3(c):</strong> What is XML? Explain how to write an XML document. Explain XML grammar in detail. <em>(CO3)</em></div>
+      <div class="answer">
+        <h3>Answer 3(c): XML document and grammar</h3>
+        <p>XML (Extensible Markup Language) is a text format for structured data. It requires exactly one root element; case-sensitive, properly nested and closed tags; quoted attribute values; and escaped reserved characters. A well-formed document follows XML syntax; a valid document also conforms to a DTD or XML Schema.</p>
+        <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;students&gt;
+  &lt;student id="101"&gt;
+    &lt;name&gt;Asha&lt;/name&gt;
+    &lt;course&gt;MCA&lt;/course&gt;
+  &lt;/student&gt;
+&lt;/students&gt;</code></pre>
+        <p>The XML declaration is optional but identifies version and encoding. Elements may contain text or child elements; empty elements can be written as <code>&lt;item /&gt;</code>. A schema defines application-specific structure and allowed content.</p>
+      </div>
+
+      <h3>Question 4</h3>
+      <div class="prompt"><strong>Question 4(a):</strong> What do you mean by NPM in Node.js? Write a program to create, insert, and update a database using MongoDB. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(a): npm and MongoDB operations</h3>
+        <p>npm is the package manager and registry commonly used with Node.js to install dependencies and run scripts. Install the MongoDB driver with <code>npm install mongodb</code>. MongoDB creates a database/collection when data is first written.</p>
+        <pre><code>const { MongoClient } = require("mongodb");
+async function main() {
+  const client = new MongoClient(process.env.MONGODB_URI);
+  try {
+    await client.connect();
+    const students = client.db("college").collection("students");
+    const created = await students.insertOne({ roll: 101, name: "Asha" });
+    await students.updateOne(
+      { _id: created.insertedId },
+      { $set: { name: "Asha Sharma" } }
+    );
+    console.log("Created and updated student.");
+  } finally {
+    await client.close();
+  }
+}
+main().catch((error) =&gt; {
+  console.error("MongoDB operation failed:", error);
+  process.exitCode = 1;
+});</code></pre>
+        <p>Store connection credentials in protected environment configuration, not source code.</p>
+      </div>
+      <div class="prompt"><strong>Question 4(b):</strong> Explain the purpose of module.exports. Create a module named “function.js” and access the module in the application “index.js”. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(b): Node.js module export</h3>
+        <p><code>module.exports</code> defines what a CommonJS module makes available to other files. This supports reusable, testable units with a clear interface.</p>
+        <pre><code>// function.js
+function greet(name) { return `Hello, ${name}!`; }
+module.exports = { greet };
+
+// index.js
+const { greet } = require("./function");
+console.log(greet("Asha"));</code></pre>
+        <p>For ECMAScript modules, use <code>export</code> and <code>import</code> instead and configure the project accordingly.</p>
+      </div>
+      <div class="prompt"><strong>Question 4(c):</strong> What is Node.js? How does it work? Explain REPL in the context of Node.js. <em>(CO4)</em></div>
+      <div class="answer">
+        <h3>Answer 4(c): Node.js and REPL</h3>
+        <p>Node.js executes JavaScript outside the browser using Google’s V8 engine. Its event loop and asynchronous, non-blocking I/O help one process serve many I/O-waiting tasks. CPU-heavy synchronous work can block the event loop, and may need worker threads or a separate service.</p>
+        <p>REPL means <strong>Read-Eval-Print-Loop</strong>: Node reads an expression, evaluates it, prints the result and waits for another. Run <code>node</code> in a terminal; entering <code>2 + 3</code> prints <code>5</code>. Use <code>.help</code> to see commands and <code>.exit</code> to quit. REPL is useful for experiments and learning.</p>
+      </div>
+
+      <h3>Question 5</h3>
+      <div class="prompt"><strong>Question 5(a):</strong> What is a content management system used for? What are the advantages of a content management system? Write the steps to create a website using WordPress. <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(a): CMS and WordPress</h3>
+        <p>A CMS lets users create, organize and publish website content through an administrative interface. Benefits include reusable themes, centralized content, user roles/workflows, extensions and faster publishing. A CMS still needs maintenance, backups and security updates.</p>
+        <ol>
+          <li>Choose a domain and WordPress-compatible host; configure HTTPS.</li>
+          <li>Create a database and install WordPress through the host installer or official package.</li>
+          <li>Set a strong administrator account and update WordPress, themes and plugins.</li>
+          <li>Select a responsive theme; create pages, navigation and posts; add accessible media.</li>
+          <li>Configure backups, security and SEO; test mobile/desktop views; publish and maintain.</li>
+        </ol>
+      </div>
+      <div class="prompt"><strong>Question 5(b):</strong> What do you mean by web application deployment? How do you deploy a static website using FTP? <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(b): Deploying a static website</h3>
+        <p>Deployment makes an application available on a target server or hosting platform. A static site consists of HTML, CSS, JavaScript and media files that can be served without application-server execution.</p>
+        <ol>
+          <li>Build and test the site locally; identify the host’s document root.</li>
+          <li>Obtain the provider’s host, username, port and authentication details securely.</li>
+          <li>Use an FTP client to transfer built files while preserving directory paths.</li>
+          <li>Configure domain/DNS and HTTPS; test pages, assets and responsive layout.</li>
+          <li>Prefer SFTP or FTPS over plain FTP because plain FTP does not encrypt credentials or traffic.</li>
+        </ol>
+      </div>
+      <div class="prompt"><strong>Question 5(c):</strong> What is Elastic Beanstalk? How do you deploy serverless applications and deploy using Elastic Beanstalk? <em>(CO5)</em></div>
+      <div class="answer">
+        <h3>Answer 5(c): Elastic Beanstalk and serverless</h3>
+        <p>AWS Elastic Beanstalk is a managed application platform that provisions resources such as EC2 instances, load balancers and autoscaling groups, and handles deployment and health monitoring. It simplifies hosting but is not itself serverless compute: the environment generally includes managed servers. AWS Lambda with API Gateway is a common serverless option.</p>
+        <p><strong>Elastic Beanstalk:</strong> prepare the app, use <code>eb init</code> to select application/platform, create an environment with <code>eb create</code>, deploy with <code>eb deploy</code>, then verify health/logs and configure environment variables, scaling, domain and HTTPS.</p>
+        <p><strong>Serverless:</strong> package function code, define functions/triggers/permissions using AWS SAM or Serverless Framework, deploy the stack, test the Lambda/API Gateway endpoint and monitor logs. Choose the deployment model to match the application; do not describe an always-on Elastic Beanstalk environment as serverless.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Prepared as a study aid from all five supplied examination papers. Review syntax and adapt
+      examples to the conventions taught in your course.</p>
+  </footer>
+</body>
+
+</html>
